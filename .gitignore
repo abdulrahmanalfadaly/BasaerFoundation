@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.output/
+.nitro/
+.tanstack/
+routeTree.gen.ts
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.DS_Store
+.vscode

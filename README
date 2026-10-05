@@ -1,0 +1,90 @@
+# basaerfoundation
+
+Website for **هيئة بصائر العالمية** (Basaer Foundation) — Arabic, RTL.
+
+> تحصين.. هداية.. دعوة
+
+## Stack
+
+A pnpm + Turborepo monorepo with a TypeScript frontend and a Python backend.
+
+**Monorepo**
+
+- [pnpm](https://pnpm.io) workspaces (`apps/*`, `packages/*`), pnpm `^11.9`
+- [Turborepo](https://turborepo.com) `^2.11` (installed at the root; no `turbo.json` pipeline yet)
+
+**`apps/web` — the site**
+
+- [TanStack Start](https://tanstack.com/start) `1.168` (full-stack React, SSR + server functions)
+- [React](https://react.dev) `19.2` on [Vite](https://vite.dev) `8`, [TypeScript](https://www.typescriptlang.org) `6` (strict)
+- [TanStack Router](https://tanstack.com/router) `1.170` — file-based routing from `src/routes`, generated via `tsr generate`
+- [TanStack Query](https://tanstack.com/query) `5.104` wired to the router through `@tanstack/react-router-ssr-query`
+- [Tailwind CSS](https://tailwindcss.com) `v4` via `@tailwindcss/vite` (no config file — tokens live in `src/styles.css`)
+- [shadcn/ui](https://ui.shadcn.com) (`radix-nova` style, `rtl: true`) on [Radix UI](https://www.radix-ui.com), with `class-variance-authority`, `tw-animate-css`, and [lucide](https://lucide.dev) icons
+- Fonts: [Cairo](https://fontsource.org/fonts/cairo) + [El Messiri](https://fontsource.org/fonts/el-messiri) (variable, self-hosted via Fontsource)
+- [ESLint](https://eslint.org) `9` with [`@tanstack/eslint-config`](https://tanstack.com/config/latest/docs/eslint) + [Prettier](https://prettier.io) `3`
+- TanStack Devtools in development
+
+**`apps/api` — FastAPI service (scaffold)**
+
+- Python `>=3.14`, [FastAPI](https://fastapi.tiangolo.com) `>=0.141` (`fastapi[standard]`), dependencies managed by [uv](https://docs.astral.sh/uv/)
+- Currently the generated starter routes only; `app/db.py` and `app/config.py` are empty placeholders. The site does not call it yet.
+
+## Layout
+
+```
+apps/
+  web/            TanStack Start app — the public site
+    src/routes/   file-based routes (index, about, programs, challenges,
+                  observatory, media, partnerships, coming-soon,
+                  plus sitemap.xml and robots.txt)
+    src/lib/      page content as typed data modules + site metadata
+    src/server/   server functions (contact form)
+    src/components/  ui/ (shadcn), home/, layout/, shared
+  api/            FastAPI service (uv)
+packages/         shared packages (empty)
+```
+
+Page copy lives in `src/lib/*.ts` as plain typed objects rather than in the components, so text can be edited without touching JSX. Site-wide details (name, tagline, phone, email, socials) are in `src/lib/site.ts`.
+
+## Getting started
+
+```bash
+pnpm install
+
+# the site
+cd apps/web
+pnpm dev            # http://localhost:3000
+```
+
+The API is separate:
+
+```bash
+cd apps/api
+uv sync
+uv run fastapi dev app/main.py
+```
+
+### Web scripts
+
+| Script                 | What it does                            |
+| ---------------------- | --------------------------------------- |
+| `pnpm dev`             | Vite dev server on port 3000            |
+| `pnpm build`           | production build                        |
+| `pnpm preview`         | serve the production build              |
+| `pnpm generate-routes` | regenerate `src/routeTree.gen.ts`       |
+| `pnpm lint`            | ESLint                                  |
+| `pnpm format`          | Prettier write + `eslint --fix`         |
+| `pnpm check`           | Prettier check (no writes)              |
+
+## Environment
+
+The partnerships contact form posts to a server function that sends mail through the [Resend](https://resend.com) HTTP API. Copy `apps/web/.env.example` to `apps/web/.env` and fill in:
+
+| Variable             | Notes                                                              |
+| -------------------- | ------------------------------------------------------------------ |
+| `RESEND_API_KEY`     | required to actually send                                          |
+| `CONTACT_TO_EMAIL`   | recipient                                                          |
+| `CONTACT_FROM_EMAIL` | must be a verified Resend sender; falls back to `onboarding@resend.dev` |
+
+Without these the form degrades gracefully, telling visitors to use email or WhatsApp instead.
