@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,92 +378,157 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="observatory.html">المرصد</a></li>
-               <li aria-current="page">التقارير السنوية</li>
-               </ol>
-               <h1>التقارير السنوية: الصورة الكاملة للمشهد</h1>
-               <p class="bsr-hero-lead">التقرير السنوي ليس وثيقة تُحفظ، بل خريطة طريق تحول الرصد إلى خطة عمل.</p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/data.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="observatory.html">المرصد</a></li>
+         <li aria-current="page">التقارير السنوية</li>
+         </ol>
+         <h1 data-split>التقارير السنوية<span class="bsr-hero-sub">الصورة الكاملة للمشهد</span></h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">التقرير السنوي ليس وثيقة تُحفظ، بل خريطة طريق تحول الرصد إلى خطة عمل.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم المرصد">
+         <div class="container">
+         <ul>
+         <li><a href="observatory.html">مرصد بصائر العالمي</a></li>
+         <li><a href="indicators.html">مؤشرات الإلحاد</a></li>
+         <li><a href="annual-reports.html" aria-current="page">التقارير السنوية</a></li>
+         <li><a href="analyses.html">التحليلات الدورية</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-photo ">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>التقارير المخطط <span class="bsr-u">لها<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ul class="bsr-pcs n3">
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-pc-img"><img src="assets/img/pages/globe.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-file-chart-column" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">قريبًا</span>
+         <h3>حال الإلحاد في العالم الإسلامي 2026</h3>
+         <p>رصد لأبرز التحولات والتيارات والمنصات خلال العام.</p>
+         </div>
+         </li>
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-pc-img"><img src="assets/img/pages/phone.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-file-chart-column" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">قيد الإعداد</span>
+         <h3>جيل Z وتيارات الإلحاد الرقمي 2027</h3>
+         <p>دراسة لأنماط استهلاك المحتوى الإلحادي في الفئة العمرية الصاعدة.</p>
+         </div>
+         </li>
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <div class="bsr-pc-img"><img src="assets/img/pages/horizon.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-file-chart-column" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">قيد الإعداد</span>
+         <h3>الإلحاد في الجاليات المسلمة بالغرب 2028</h3>
+         <p>قراءة في ظاهرة الجيل الثاني ومحفزاتها الاجتماعية والفكرية.</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <h2>التقارير المخطط لها</h2>
-                     <ul class="bsr-cards">
-                     <li class="bsr-card">
-                     <i class="fa-light fa-file-chart-column" aria-hidden="true"></i>
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>حال الإلحاد في العالم الإسلامي 2026</h3>
-                     <p>رصد لأبرز التحولات والتيارات والمنصات خلال العام.</p>
-                     </li>
-                     <li class="bsr-card">
-                     <i class="fa-light fa-file-chart-column" aria-hidden="true"></i>
-                     <span class="bsr-tag">قيد الإعداد</span>
-                     <h3>جيل Z وتيارات الإلحاد الرقمي 2027</h3>
-                     <p>دراسة لأنماط استهلاك المحتوى الإلحادي في الفئة العمرية الصاعدة.</p>
-                     </li>
-                     <li class="bsr-card">
-                     <i class="fa-light fa-file-chart-column" aria-hidden="true"></i>
-                     <span class="bsr-tag">قيد الإعداد</span>
-                     <h3>الإلحاد في الجاليات المسلمة بالغرب 2028</h3>
-                     <p>قراءة في ظاهرة الجيل الثاني ومحفزاتها الاجتماعية والفكرية.</p>
-                     </li>
-                     </ul>
-                     <h2>ماذا يتضمن كل تقرير؟</h2>
-                     <ol>
-                     <li>تحليل إحصائي للعام المنصرم.</li>
-                     <li>رصد أبرز القضايا الفكرية المثارة.</li>
-                     <li>تقييم أداء المنصات الإلحادية.</li>
-                     <li>تحليل التغيرات في خطاب القراءات الحداثية.</li>
-                     <li>توصيات استراتيجية للعام التالي.</li>
-                     </ol>
-                     <h2>خصائص التقرير</h2>
-                     <ul>
-                     <li>بيانات موثقة مع ذكر مصادرها.</li>
-                     <li>رسوم بيانية وتحليلات مقارنة.</li>
-                     <li>قراءة متعددة الأبعاد: دينية ونفسية واجتماعية وإعلامية.</li>
-                     <li>ملخص تنفيذي لصناع القرار، ونسخة مفصلة للباحثين.</li>
-                     </ul>
-                     <h2>اطلب نسخة عند الصدور</h2>
-                     <p>أرسل اسمك وجهتك من <a href="contact.html">صفحة التواصل</a> واكتب في الموضوع «التقرير السنوي»، لنرسله إليك عند صدوره.</p>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم المرصد">
-                     <h2>المرصد</h2>
-                     <ul>
-                     <li><a href="observatory.html">مرصد بصائر العالمي</a></li>
-                     <li><a href="indicators.html">مؤشرات الإلحاد</a></li>
-                     <li><a href="annual-reports.html" aria-current="page">التقارير السنوية</a></li>
-                     <li><a href="analyses.html">التحليلات الدورية</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-s is-numbers is-cream">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>ماذا يتضمن كل <span class="bsr-u">تقرير؟<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ol class="bsr-nb n5 is-text">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-nb-n" aria-hidden="true">١</span>
+         <p>تحليل إحصائي للعام المنصرم.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <span class="bsr-nb-n" aria-hidden="true">٢</span>
+         <p>رصد أبرز القضايا الفكرية المثارة.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <span class="bsr-nb-n" aria-hidden="true">٣</span>
+         <p>تقييم أداء المنصات الإلحادية.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <span class="bsr-nb-n" aria-hidden="true">٤</span>
+         <p>تحليل التغيرات في خطاب القراءات الحداثية.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-nb-n" aria-hidden="true">٥</span>
+         <p>توصيات استراتيجية للعام التالي.</p>
+         </li>
+         </ol>
+
          </div>
+         </section>
+
+         <section class="bsr-s is-split ">
+         <div class="container">
+         <div class="bsr-two">
+         <div class="bsr-fig f-gold wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-fig-1"><div data-drift="34"><img src="assets/img/pages/telescope.webp" alt="" loading="lazy"></div></div>
+         <span class="bsr-fig-star" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         </div>
+         <div class="bsr-two-tx bsr-content">
+         <h2 data-split>خصائص التقرير</h2>
+         <div class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <ul class="bsr-ticks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">بيانات موثقة مع ذكر مصادرها.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.18s">رسوم بيانية وتحليلات مقارنة.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.26s">قراءة متعددة الأبعاد: دينية ونفسية واجتماعية وإعلامية.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">ملخص تنفيذي لصناع القرار، ونسخة مفصلة للباحثين.</li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         </div>
+         </section>
+
+         <section class="bsr-s is-cta is-cream">
+         <div class="container">
+         <div class="bsr-box">
+         <div class="bsr-box-tx wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2 data-split>اطلب نسخة عند الصدور</h2>
+         <p>أرسل اسمك وجهتك من <a href="contact.html">صفحة التواصل</a> واكتب في الموضوع «التقرير السنوي»، لنرسله إليك عند صدوره.</p>
+         <a class="bsr-btn is-light" href="contact.html">راسلنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         <div class="bsr-box-img wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s"><div data-drift="24"><img src="assets/img/pages/data.webp" alt="" loading="lazy"></div></div>
+         </div>
+         </div>
+         </section>
 
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
+
+         <a class="bsr-next-p" href="analyses.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/mind.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>التحليلات الدورية</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -568,12 +635,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

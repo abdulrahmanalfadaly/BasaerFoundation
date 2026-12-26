@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,98 +378,203 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="articles.html">المعرفة</a></li>
-               <li aria-current="page">هل يتعارض العلم مع الإيمان؟</li>
-               </ol>
-               <h1>هل يتعارض العلم مع الإيمان؟</h1>
-               <p class="bsr-hero-lead">كثير مما يُعرض على أنه صراع بين العلم والدين هو في الحقيقة صراع بين فلسفتين، تتكلم إحداهما بلسان العلم.</p>
-               <p class="bsr-hero-meta"><span><i class="fa-light fa-tag" aria-hidden="true"></i>العلم والإيمان</span><span><i class="fa-light fa-clock" aria-hidden="true"></i>قراءة 2 دقائق</span></p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/telescope.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="articles.html">المعرفة</a></li>
+         <li aria-current="page">هل يتعارض العلم مع الإيمان؟</li>
+         </ol>
+         <h1 data-split>هل يتعارض العلم مع الإيمان؟</h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">كثير مما يُعرض على أنه صراع بين العلم والدين هو في الحقيقة صراع بين فلسفتين، تتكلم إحداهما بلسان العلم.</p>
+         <p class="bsr-hero-meta"><span><i class="fa-light fa-tag" aria-hidden="true"></i>العلم والإيمان</span><span><i class="fa-light fa-clock" aria-hidden="true"></i>قراءة 2 دقائق</span></p>
+         </div>
+         </section>
+         <div class="bsr-readbar" aria-hidden="true"><i></i></div>
+         <div class="bsr-main">
+         <div class="container">
+         <div class="bsr-layout">
+         <article class="bsr-content is-article-body">
+         <h2 id="s1" data-split>فرّق بين أمرين</h2>
+         <p><strong>العلم التجريبي</strong> طريقة لدراسة الطبيعة بالملاحظة والتجربة، وقد حققت نجاحًا كبيرًا في مجالها.</p>
+         <p><strong>العلموية</strong> موقف فلسفي يقول: هذه الطريقة هي السبيل الوحيد إلى المعرفة، وما لا تصل إليه فهو غير موجود أو لا معنى له.</p>
+         <p>المسلم لا مشكلة له مع الأول، بل هو مأمور بالنظر في الكون. الخلاف مع الثاني، وهو ليس علمًا.</p>
+         <blockquote data-words class="bsr-ayah">
+         <p>﴿ قُلِ ٱنظُرُواْ مَاذَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ ﴾</p>
+         <footer>سورة يونس، الآية ١٠١</footer>
+         </blockquote>
+         <h2 id="s2" data-split>العلموية تنقض نفسها</h2>
+         <p>خذ العبارة: «لا يصح إلا ما يثبت بالتجربة». بأي تجربة ثبتت هذه العبارة؟ لا يوجد مختبر يستطيع أن يثبتها. فهي دعوى فلسفية تسقط بالمعيار الذي وضعته.</p>
+         <p>وهناك معارف نثق بها ولا يثبتها المختبر، بل يحتاج إليها قبل أن يبدأ:</p>
+         <ul>
+         <li>أن العالم الخارجي موجود حقًا وليس وهمًا.</li>
+         <li>أن قوانين الأمس ستعمل غدًا.</li>
+         <li>أن قواعد المنطق والرياضيات صحيحة.</li>
+         <li>أن الأمانة في نقل النتائج واجبة.</li>
+         </ul>
+         <h2 id="s3" data-split>تفسير الآلية لا يلغي الفاعل</h2>
+         <p>إذا سألت: لماذا يغلي الماء في الإبريق؟ فقد يقال: لأن الحرارة رفعت طاقة جزيئاته. وقد يقال: لأنني أريد كوبًا من الشاي. الجوابان صحيحان، ولا يلغي أحدهما الآخر. الأول يصف الآلية، والثاني يذكر القصد.</p>
+         <p>كذلك حين يكشف العلم كيف ينزل المطر، فهو لا يقول إن الله لم ينزله. اكتشاف قوانين المحرك لا ينفي وجود المهندس.</p>
+         <figure class="bsr-inpic wow zoomIn" data-wow-duration=".9s" data-wow-delay="0.10s"><div data-drift="30"><img src="assets/img/pages/mind.webp" alt="" loading="lazy"></div></figure>
+         <h2 id="s4" data-split>الإيمان ليس سدًا للفجوات</h2>
+         <p>يقال: كان الناس ينسبون ما يجهلونه إلى الله، فكلما تقدم العلم ضاق مكانه. وهذا تصوير غير دقيق. فالقرآن لا يستدل بما نجهله بل بما نراه: الإبل والسماء والجبال والأرض والنفس.</p>
+         <blockquote data-words class="bsr-ayah">
+         <p>﴿ أَفَلَا يَنظُرُونَ إِلَى ٱلۡإِبِلِ كَيۡفَ خُلِقَتۡ ﴿١٧﴾ وَإِلَى ٱلسَّمَآءِ كَيۡفَ رُفِعَتۡ ﴿١٨﴾ وَإِلَى ٱلۡجِبَالِ كَيۡفَ نُصِبَتۡ ﴿١٩﴾ وَإِلَى ٱلۡأَرۡضِ كَيۡفَ سُطِحَتۡ ﴿٢٠﴾ ﴾</p>
+         <footer>سورة الغاشية، الآيات ١٧–٢٠</footer>
+         </blockquote>
+         <p>الدليل ليس في الثغرة، بل في وجود النظام نفسه. لماذا يوجد كون يمكن فهمه؟ ولماذا تطيع المادة قوانين رياضية دقيقة؟ هذه الأسئلة لا تضيق مع تقدم العلم، بل تتسع.</p>
+         <h2 id="s5" data-split>ماذا لو ظهر تعارض؟</h2>
+         <p>القاعدة التي قررها علماء المسلمين أن الدليلين القطعيين لا يتعارضان. فإذا بدا تعارض فالاحتمالات محصورة:</p>
+         <ol>
+         <li>أن تكون المسألة العلمية فرضية لم تستقر بعد.</li>
+         <li>أن يكون فهمنا للنص غير دقيق، أو أن النص المنسوب إلى الشرع غير ثابت.</li>
+         <li>أن يكون الاثنان صحيحين وكل منهما يتكلم عن جانب مختلف.</li>
+         </ol>
+         <p>والموقف المتزن أن نتأنى. فلا نرد حقيقة علمية بفهم ظني، ولا نلوي نصًا ليوافق نظرية قد تتغير بعد سنوات.</p>
+         <h2 id="s6" data-split>تنبيه إلى الجانب الآخر</h2>
+         <p>الدفاع عن الإيمان بمعلومة علمية خاطئة يضر أكثر مما ينفع. حين يكتشف الشاب أن «الإعجاز» الذي احتُج به عليه غير صحيح، قد يظن أن الدين كله كذلك. الأمانة العلمية واجبة علينا قبل غيرنا.</p>
+         <section class="bsr-sources">
+         <h2>للاستزادة</h2>
+         <ul>
+         <li>ابن تيمية، «درء تعارض العقل والنقل».</li>
+         <li>Alvin Plantinga, <em lang="en" dir="ltr">Where the Conflict Really Lies: Science, Religion, and Naturalism</em>, 2011.</li>
+         <li>John Lennox, <em lang="en" dir="ltr">God's Undertaker: Has Science Buried God?</em>, 2007.</li>
+         </ul>
+         </section>
+         </article>
+         <aside class="bsr-aside">
+         <nav class="bsr-toc" aria-label="محتويات الصفحة">
+         <h2>في هذه الصفحة</h2>
+         <ol>
+         <li><a href="#s1">فرّق بين أمرين</a></li>
+         <li><a href="#s2">العلموية تنقض نفسها</a></li>
+         <li><a href="#s3">تفسير الآلية لا يلغي الفاعل</a></li>
+         <li><a href="#s4">الإيمان ليس سدًا للفجوات</a></li>
+         <li><a href="#s5">ماذا لو ظهر تعارض؟</a></li>
+         <li><a href="#s6">تنبيه إلى الجانب الآخر</a></li>
+         </ol>
+         </nav>
+         <div class="bsr-sidenav">
+         <h2>عندك سؤال؟</h2>
+         <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
+         <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
+         </div>
+         </aside>
+         </div>
+         </div>
+         </div>
+         <section class="bsr-s is-slider is-cream">
+         <div class="container">
+         <div class="bsr-slider">
+         <div class="bsr-sh is-row">
+         <h2 data-split>اقرأ أيضًا</h2>
+         <div class="bsr-nav"><button type="button" class="bsr-prev" aria-label="السابق"><i class="fa-regular fa-arrow-right" aria-hidden="true"></i></button><button type="button" class="bsr-next" aria-label="التالي"><i class="fa-regular fa-arrow-left" aria-hidden="true"></i></button></div>
+         </div>
+         <div class="swiper">
+         <div class="swiper-wrapper">
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="نقد المادية">
+         <div class="bsr-ar-img"><img src="assets/img/pages/mind.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-brain" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">نقد المادية</span>
+         <h3><a href="article-materialism.html">هل تكفي المادة لتفسير الإنسان؟</a></h3>
+         <p>ثلاثة أسئلة يصعب على التصور المادي أن يجيب عنها: الوعي، والعقل الذي نثق به، والإلزام الأخلاقي.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="أدلة الإيمان">
+         <div class="bsr-ar-img"><img src="assets/img/pages/lighthouse.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-infinity" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">أدلة الإيمان</span>
+         <h3><a href="article-who-created-god.html">من خلق الخالق؟ حين يحمل السؤال خطأه في داخله</a></h3>
+         <p>لماذا لا يصح سؤال «من خلق الله؟»، وما الذي يقوله دليل السببية فعلًا، ولماذا لا يحل التسلسل بلا بداية المشكلة.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="الوعي الرقمي">
+         <div class="bsr-ar-img"><img src="assets/img/pages/broadcast.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-mobile-screen" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">الوعي الرقمي</span>
+         <h3><a href="article-short-videos.html">دقيقة واحدة تكفي للشك: كيف تتعامل مع المقاطع القصيرة؟</a></h3>
+         <p>لماذا تقنعنا المقاطع القصيرة أكثر مما ينبغي، وخمس حيل تتكرر فيها، وخطوات عملية لفحص أي شبهة قبل أن تحملها معك.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="أدلة الإيمان">
+         <div class="bsr-ar-img"><img src="assets/img/pages/horizon.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-heart-crack" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">أدلة الإيمان</span>
+         <h3><a href="article-evil.html">إذا كان الله رحيمًا، فلماذا يوجد الشر؟</a></h3>
+         <p>مناقشة مشكلة الشر على مستويين: هل ينفي وجود الألم وجود الله منطقيًا؟ وكيف نتعامل مع الألم حين يكون ألمنا نحن؟</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="حجية السنة">
+         <div class="bsr-ar-img"><img src="assets/img/pages/gate.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-scroll" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">حجية السنة</span>
+         <h3><a href="article-sunnah-authority.html">لماذا نحتاج إلى السنة والقرآن بين أيدينا؟</a></h3>
+         <p>حجية السنة من القرآن نفسه، ومن واقع العبادات، ومناقشة الاستدلال بآية «تبيانًا لكل شيء» وغيرها من حجج الاكتفاء بالقرآن.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="حجية السنة">
+         <div class="bsr-ar-img"><img src="assets/img/pages/desk.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-feather-pointed" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">حجية السنة</span>
+         <h3><a href="article-sunnah-history.html">كيف وصلت إلينا السنة؟ قصة التدوين والإسناد</a></h3>
+         <p>مراحل حفظ السنة من الكتابة في العهد النبوي إلى الجمع الرسمي ثم المصنفات، وكيف يعمل نقد السند والمتن، والرد على دعوى التدوين بعد مئتي سنة.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         <div class="bsr-dots"></div>
+         </div>
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <h2>فرّق بين أمرين</h2>
-                     <p><strong>العلم التجريبي</strong> طريقة لدراسة الطبيعة بالملاحظة والتجربة، وقد حققت نجاحًا كبيرًا في مجالها.</p>
-                     <p><strong>العلموية</strong> موقف فلسفي يقول: هذه الطريقة هي السبيل الوحيد إلى المعرفة، وما لا تصل إليه فهو غير موجود أو لا معنى له.</p>
-                     <p>المسلم لا مشكلة له مع الأول، بل هو مأمور بالنظر في الكون. الخلاف مع الثاني، وهو ليس علمًا.</p>
-                     <blockquote class="bsr-ayah">
-                     <p>﴿ قُلِ ٱنظُرُواْ مَاذَا فِي ٱلسَّمَٰوَٰتِ وَٱلۡأَرۡضِ ﴾</p>
-                     <footer>سورة يونس، الآية ١٠١</footer>
-                     </blockquote>
-                     <h2>العلموية تنقض نفسها</h2>
-                     <p>خذ العبارة: «لا يصح إلا ما يثبت بالتجربة». بأي تجربة ثبتت هذه العبارة؟ لا يوجد مختبر يستطيع أن يثبتها. فهي دعوى فلسفية تسقط بالمعيار الذي وضعته.</p>
-                     <p>وهناك معارف نثق بها ولا يثبتها المختبر، بل يحتاج إليها قبل أن يبدأ:</p>
-                     <ul>
-                     <li>أن العالم الخارجي موجود حقًا وليس وهمًا.</li>
-                     <li>أن قوانين الأمس ستعمل غدًا.</li>
-                     <li>أن قواعد المنطق والرياضيات صحيحة.</li>
-                     <li>أن الأمانة في نقل النتائج واجبة.</li>
-                     </ul>
-                     <h2>تفسير الآلية لا يلغي الفاعل</h2>
-                     <p>إذا سألت: لماذا يغلي الماء في الإبريق؟ فقد يقال: لأن الحرارة رفعت طاقة جزيئاته. وقد يقال: لأنني أريد كوبًا من الشاي. الجوابان صحيحان، ولا يلغي أحدهما الآخر. الأول يصف الآلية، والثاني يذكر القصد.</p>
-                     <p>كذلك حين يكشف العلم كيف ينزل المطر، فهو لا يقول إن الله لم ينزله. اكتشاف قوانين المحرك لا ينفي وجود المهندس.</p>
-                     <h2>الإيمان ليس سدًا للفجوات</h2>
-                     <p>يقال: كان الناس ينسبون ما يجهلونه إلى الله، فكلما تقدم العلم ضاق مكانه. وهذا تصوير غير دقيق. فالقرآن لا يستدل بما نجهله بل بما نراه: الإبل والسماء والجبال والأرض والنفس.</p>
-                     <blockquote class="bsr-ayah">
-                     <p>﴿ أَفَلَا يَنظُرُونَ إِلَى ٱلۡإِبِلِ كَيۡفَ خُلِقَتۡ ﴿١٧﴾ وَإِلَى ٱلسَّمَآءِ كَيۡفَ رُفِعَتۡ ﴿١٨﴾ وَإِلَى ٱلۡجِبَالِ كَيۡفَ نُصِبَتۡ ﴿١٩﴾ وَإِلَى ٱلۡأَرۡضِ كَيۡفَ سُطِحَتۡ ﴿٢٠﴾ ﴾</p>
-                     <footer>سورة الغاشية، الآيات ١٧–٢٠</footer>
-                     </blockquote>
-                     <p>الدليل ليس في الثغرة، بل في وجود النظام نفسه. لماذا يوجد كون يمكن فهمه؟ ولماذا تطيع المادة قوانين رياضية دقيقة؟ هذه الأسئلة لا تضيق مع تقدم العلم، بل تتسع.</p>
-                     <h2>ماذا لو ظهر تعارض؟</h2>
-                     <p>القاعدة التي قررها علماء المسلمين أن الدليلين القطعيين لا يتعارضان. فإذا بدا تعارض فالاحتمالات محصورة:</p>
-                     <ol>
-                     <li>أن تكون المسألة العلمية فرضية لم تستقر بعد.</li>
-                     <li>أن يكون فهمنا للنص غير دقيق، أو أن النص المنسوب إلى الشرع غير ثابت.</li>
-                     <li>أن يكون الاثنان صحيحين وكل منهما يتكلم عن جانب مختلف.</li>
-                     </ol>
-                     <p>والموقف المتزن أن نتأنى. فلا نرد حقيقة علمية بفهم ظني، ولا نلوي نصًا ليوافق نظرية قد تتغير بعد سنوات.</p>
-                     <h2>تنبيه إلى الجانب الآخر</h2>
-                     <p>الدفاع عن الإيمان بمعلومة علمية خاطئة يضر أكثر مما ينفع. حين يكتشف الشاب أن «الإعجاز» الذي احتُج به عليه غير صحيح، قد يظن أن الدين كله كذلك. الأمانة العلمية واجبة علينا قبل غيرنا.</p>
-                     <section class="bsr-sources">
-                     <h2>للاستزادة</h2>
-                     <ul>
-                     <li>ابن تيمية، «درء تعارض العقل والنقل».</li>
-                     <li>Alvin Plantinga, <em lang="en" dir="ltr">Where the Conflict Really Lies: Science, Religion, and Naturalism</em>, 2011.</li>
-                     <li>John Lennox, <em lang="en" dir="ltr">God's Undertaker: Has Science Buried God?</em>, 2007.</li>
-                     </ul>
-                     </section>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="مقالات ذات صلة">
-                     <h2>اقرأ أيضًا</h2>
-                     <ul>
-                     <li><a href="article-materialism.html">هل تكفي المادة لتفسير الإنسان؟</a></li>
-                     <li><a href="article-who-created-god.html">من خلق الخالق؟ حين يحمل السؤال خطأه في داخله</a></li>
-                     <li><a href="article-short-videos.html">دقيقة واحدة تكفي للشك: كيف تتعامل مع المقاطع القصيرة؟</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
-         </div>
-
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
 
       </main>
@@ -575,12 +682,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,115 +378,219 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="about.html">عن بصائر</a></li>
-               <li aria-current="page">الخطة الاستراتيجية</li>
-               </ol>
-               <h1>الخطة الاستراتيجية: من الفكرة إلى مؤسسة مستدامة</h1>
-               <p class="bsr-hero-lead">خطة مرحلية واضحة لبناء مؤسسة طويلة النفس، تبدأ بالتأسيس القانوني والعلمي وتنتهي بالاستدامة.</p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/palm.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="about.html">عن بصائر</a></li>
+         <li aria-current="page">الخطة الاستراتيجية</li>
+         </ol>
+         <h1 data-split>الخطة الاستراتيجية<span class="bsr-hero-sub">من الفكرة إلى مؤسسة مستدامة</span></h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">خطة مرحلية واضحة لبناء مؤسسة طويلة النفس، تبدأ بالتأسيس القانوني والعلمي وتنتهي بالاستدامة.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم عن بصائر">
+         <div class="container">
+         <ul>
+         <li><a href="about.html">من نحن</a></li>
+         <li><a href="methodology.html">منهجنا</a></li>
+         <li><a href="strategy.html" aria-current="page">الخطة الاستراتيجية</a></li>
+         <li><a href="board-of-trustees.html">مجلس الأمناء</a></li>
+         <li><a href="board-of-directors.html">مجلس الإدارة</a></li>
+         <li><a href="faq.html">الأسئلة الشائعة</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-dark is-phases">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>المراحل <span class="bsr-u">الثلاث<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ul class="bsr-ph-nav" role="tablist">
+         <li role="presentation"><button type="button" role="tab" id="ph1-t0" data-bs-toggle="tab" data-bs-target="#ph1-p0" aria-controls="ph1-p0" aria-selected="true" class="active"><small>١</small>المرحلة التأسيسية</button></li>
+         <li role="presentation"><button type="button" role="tab" id="ph1-t1" data-bs-toggle="tab" data-bs-target="#ph1-p1" aria-controls="ph1-p1" aria-selected="false"><small>٢</small>المرحلة التوسعية</button></li>
+         <li role="presentation"><button type="button" role="tab" id="ph1-t2" data-bs-toggle="tab" data-bs-target="#ph1-p2" aria-controls="ph1-p2" aria-selected="false"><small>٣</small>المرحلة الاستراتيجية</button></li>
+         </ul>
+         <div class="tab-content">
+         <div class="tab-pane fade show active" id="ph1-p0" role="tabpanel" aria-labelledby="ph1-t0">
+         <div class="bsr-ph-in">
+         <div class="bsr-ph-img"><img src="assets/img/pages/study.webp" alt="" loading="lazy"></div>
+         <div class="bsr-ph-tx bsr-content">
+         <h3>من البداية حتى الشهر الثاني عشر</h3>
+         <ul class="bsr-ticks">
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.10s">إعداد النظام الأساسي للهيئة.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.18s">تسجيل الهيئة دوليًا.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.26s">اختيار مجلس الأمناء والخبراء.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.34s">إطلاق موقع إلكتروني احترافي.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.42s">البدء بإعداد عشر دراسات تأسيسية.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.50s">إطلاق حملة إعلامية لتعريف الجمهور بالهيئة.</li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         <div class="tab-pane fade" id="ph1-p1" role="tabpanel" aria-labelledby="ph1-t1">
+         <div class="bsr-ph-in">
+         <div class="bsr-ph-img"><img src="assets/img/pages/workshop.webp" alt="" loading="lazy"></div>
+         <div class="bsr-ph-tx bsr-content">
+         <h3>السنتان الثانية والثالثة</h3>
+         <ul class="bsr-ticks">
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.10s">إنشاء مرصد بصائر، وإصدار التحليل الدوري لظاهرة الإلحاد.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.18s">إنتاج برامج إعلامية تشمل يوتيوب والبودكاست والوثائقيات.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.26s">إطلاق منصة تعليمية تقدم دورات في تحقيق الإيمان، ودراسات نقدية للفلسفات المادية، والرد على الإلحاد والفلسفات الحديثة.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.34s">عقد مؤتمرات دولية سنوية.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.42s">تأسيس مكاتب إقليمية في الخليج وتركيا وأوروبا وشرق آسيا.</li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         <div class="tab-pane fade" id="ph1-p2" role="tabpanel" aria-labelledby="ph1-t2">
+         <div class="bsr-ph-in">
+         <div class="bsr-ph-img"><img src="assets/img/pages/globe.webp" alt="" loading="lazy"></div>
+         <div class="bsr-ph-tx bsr-content">
+         <h3>من السنة الثالثة إلى الخامسة</h3>
+         <ul class="bsr-ticks">
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.10s">إصدار موسوعة عالمية للرد على الإلحاد.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.18s">تقديم برامج جامعية بالتعاون مع جامعات إسلامية.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.26s">إنشاء صندوق تمويل وقفي لضمان الاستدامة.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.34s">إطلاق حملات عالمية لحماية الهوية الإيمانية.</li>
+         <li class="" data-wow-duration=".9s" data-wow-delay="0.42s">تدريب ألف متخصص ومحاور.</li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         </div>
+         <div class="bsr-tail bsr-content wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-note">
+         <i class="fa-light fa-circle-info" aria-hidden="true"></i>
+         <p>هذه أهداف مخطط لها، وليست إنجازات مكتملة. نعلن ما يتحقق منها في صفحة <a href="news.html">البيانات والأخبار</a>.</p>
+         </div>
+         </div>
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <h2>المراحل الثلاث</h2>
-                     <h3>المرحلة التأسيسية: من البداية حتى الشهر الثاني عشر</h3>
-                     <ul>
-                     <li>إعداد النظام الأساسي للهيئة.</li>
-                     <li>تسجيل الهيئة دوليًا.</li>
-                     <li>اختيار مجلس الأمناء والخبراء.</li>
-                     <li>إطلاق موقع إلكتروني احترافي.</li>
-                     <li>البدء بإعداد عشر دراسات تأسيسية.</li>
-                     <li>إطلاق حملة إعلامية لتعريف الجمهور بالهيئة.</li>
-                     </ul>
-                     <h3>المرحلة التوسعية: السنتان الثانية والثالثة</h3>
-                     <ul>
-                     <li>إنشاء مرصد بصائر، وإصدار التحليل الدوري لظاهرة الإلحاد.</li>
-                     <li>إنتاج برامج إعلامية تشمل يوتيوب والبودكاست والوثائقيات.</li>
-                     <li>إطلاق منصة تعليمية تقدم دورات في تحقيق الإيمان، ودراسات نقدية للفلسفات المادية، والرد على الإلحاد والفلسفات الحديثة.</li>
-                     <li>عقد مؤتمرات دولية سنوية.</li>
-                     <li>تأسيس مكاتب إقليمية في الخليج وتركيا وأوروبا وشرق آسيا.</li>
-                     </ul>
-                     <h3>المرحلة الاستراتيجية: من السنة الثالثة إلى الخامسة</h3>
-                     <ul>
-                     <li>إصدار موسوعة عالمية للرد على الإلحاد.</li>
-                     <li>تقديم برامج جامعية بالتعاون مع جامعات إسلامية.</li>
-                     <li>إنشاء صندوق تمويل وقفي لضمان الاستدامة.</li>
-                     <li>إطلاق حملات عالمية لحماية الهوية الإيمانية.</li>
-                     <li>تدريب ألف متخصص ومحاور.</li>
-                     </ul>
-                     <div class="bsr-note">
-                     <i class="fa-light fa-circle-info" aria-hidden="true"></i>
-                     <p>هذه أهداف مخطط لها، وليست إنجازات مكتملة. نعلن ما يتحقق منها في صفحة <a href="news.html">البيانات والأخبار</a>.</p>
-                     </div>
-                     <h2>أهداف الهيئة</h2>
-                     <ol>
-                     <li>إعداد بحوث علمية محكمة في الرد على الإلحاد والفلسفات المعاصرة.</li>
-                     <li>إطلاق منصات إعلامية عالمية تقدم محتوى عالي الجودة بلغات متعددة.</li>
-                     <li>تدريب الدعاة والمتخصصين على مهارات الحوار العقدي والفكري.</li>
-                     <li>تقديم خدمات الدعم النفسي والاستشارات لمن يمرون بأزمات شك أو اضطرابات فكرية.</li>
-                     <li>تعزيز الهوية الإيمانية لدى الشباب عبر برامج تربوية ومعرفية.</li>
-                     <li>بناء شبكة علاقات دولية مع المؤسسات الإسلامية والمراكز البحثية.</li>
-                     <li>تأسيس مرصد عالمي يرصد ظواهر الإلحاد في العالم الإسلامي ويحللها.</li>
-                     <li>تشكيل كادر قانوني من المحامين للمشورة والتوجيهات.</li>
-                     </ol>
-                     <h2>وحدات العمل الثماني</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الوحدة</th><th scope="col">ما تقوم به</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">الدراسات والبحوث</th><td>إصدار الدراسات المحكمة، وبناء قاعدة بيانات للشبهات والردود، وإعداد الموسوعة العلمية</td></tr>
-                     <tr><th scope="row">الإعلام والتواصل</th><td>إنتاج البرامج الوثائقية، وإدارة المنصات متعددة اللغات، وحملات التوعية</td></tr>
-                     <tr><th scope="row">الإفتاء والاستشارات العقدية</th><td>استقبال أسئلة الشبهات والرد عليها، وعقد جلسات خاصة للشباب المتشكك</td></tr>
-                     <tr><th scope="row">الدعم النفسي والإرشاد</th><td>تقديم جلسات دعم نفسي وتربوي، ومعالجة الشك الناتج عن الصدمات</td></tr>
-                     <tr><th scope="row">التدريب والتأهيل</th><td>تدريب المحاورين والدعاة، وتأهيل باحثين متخصصين في نقد الإلحاد</td></tr>
-                     <tr><th scope="row">المتابعة والرصد</th><td>تتبع مؤشرات الإلحاد عالميًا، وإصدار التقارير السنوية</td></tr>
-                     <tr><th scope="row">العلاقات الدولية والشراكات</th><td>التنسيق مع الجامعات والمراكز البحثية، وبناء التحالفات المعرفية</td></tr>
-                     <tr><th scope="row">الشؤون الإدارية والمالية</th><td>إدارة الموارد البشرية، وتنمية الموارد، والاستدامة المالية</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم عن بصائر">
-                     <h2>عن بصائر</h2>
-                     <ul>
-                     <li><a href="about.html">من نحن</a></li>
-                     <li><a href="methodology.html">منهجنا</a></li>
-                     <li><a href="strategy.html" aria-current="page">الخطة الاستراتيجية</a></li>
-                     <li><a href="board-of-trustees.html">مجلس الأمناء</a></li>
-                     <li><a href="board-of-directors.html">مجلس الإدارة</a></li>
-                     <li><a href="faq.html">الأسئلة الشائعة</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-s is-numbers is-cream">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>أهداف <span class="bsr-u">الهيئة<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ol class="bsr-nb n8 is-text">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-nb-n" aria-hidden="true">١</span>
+         <p>إعداد بحوث علمية محكمة في الرد على الإلحاد والفلسفات المعاصرة.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <span class="bsr-nb-n" aria-hidden="true">٢</span>
+         <p>إطلاق منصات إعلامية عالمية تقدم محتوى عالي الجودة بلغات متعددة.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <span class="bsr-nb-n" aria-hidden="true">٣</span>
+         <p>تدريب الدعاة والمتخصصين على مهارات الحوار العقدي والفكري.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <span class="bsr-nb-n" aria-hidden="true">٤</span>
+         <p>تقديم خدمات الدعم النفسي والاستشارات لمن يمرون بأزمات شك أو اضطرابات فكرية.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-nb-n" aria-hidden="true">٥</span>
+         <p>تعزيز الهوية الإيمانية لدى الشباب عبر برامج تربوية ومعرفية.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <span class="bsr-nb-n" aria-hidden="true">٦</span>
+         <p>بناء شبكة علاقات دولية مع المؤسسات الإسلامية والمراكز البحثية.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <span class="bsr-nb-n" aria-hidden="true">٧</span>
+         <p>تأسيس مرصد عالمي يرصد ظواهر الإلحاد في العالم الإسلامي ويحللها.</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <span class="bsr-nb-n" aria-hidden="true">٨</span>
+         <p>تشكيل كادر قانوني من المحامين للمشورة والتوجيهات.</p>
+         </li>
+         </ol>
+
          </div>
+         </section>
+
+         <section class="bsr-s is-numbers ">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>وحدات العمل <span class="bsr-u">الثماني<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ol class="bsr-nb n8">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-flask" aria-hidden="true"></i></span>
+         <h3>الدراسات والبحوث</h3>
+         <p>إصدار الدراسات المحكمة، وبناء قاعدة بيانات للشبهات والردود، وإعداد الموسوعة العلمية</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-comments" aria-hidden="true"></i></span>
+         <h3>الإعلام والتواصل</h3>
+         <p>إنتاج البرامج الوثائقية، وإدارة المنصات متعددة اللغات، وحملات التوعية</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-bullhorn" aria-hidden="true"></i></span>
+         <h3>الإفتاء والاستشارات العقدية</h3>
+         <p>استقبال أسئلة الشبهات والرد عليها، وعقد جلسات خاصة للشباب المتشكك</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-telescope" aria-hidden="true"></i></span>
+         <h3>الدعم النفسي والإرشاد</h3>
+         <p>تقديم جلسات دعم نفسي وتربوي، ومعالجة الشك الناتج عن الصدمات</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-hands-holding-heart" aria-hidden="true"></i></span>
+         <h3>التدريب والتأهيل</h3>
+         <p>تدريب المحاورين والدعاة، وتأهيل باحثين متخصصين في نقد الإلحاد</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-graduation-cap" aria-hidden="true"></i></span>
+         <h3>المتابعة والرصد</h3>
+         <p>تتبع مؤشرات الإلحاد عالميًا، وإصدار التقارير السنوية</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-handshake" aria-hidden="true"></i></span>
+         <h3>العلاقات الدولية والشراكات</h3>
+         <p>التنسيق مع الجامعات والمراكز البحثية، وبناء التحالفات المعرفية</p>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <span class="bsr-nb-n" aria-hidden="true"><i class="fa-light fa-coins" aria-hidden="true"></i></span>
+         <h3>الشؤون الإدارية والمالية</h3>
+         <p>إدارة الموارد البشرية، وتنمية الموارد، والاستدامة المالية</p>
+         </li>
+         </ol>
+
+         </div>
+         </section>
 
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
+
+         <a class="bsr-next-p" href="board-of-trustees.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/arch.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>مجلس الأمناء</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -591,12 +697,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

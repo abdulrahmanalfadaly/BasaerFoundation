@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,131 +378,280 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="articles.html">المعرفة</a></li>
-               <li aria-current="page">مكتبة القارئ</li>
-               </ol>
-               <h1>مكتبة القارئ</h1>
-               <p class="bsr-hero-lead">قائمة قصيرة أفضل من قائمة طويلة لا تُقرأ. هذه كتب مرتبة بحسب الموضوع، مع المستوى المناسب لكل منها.</p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/desk.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="articles.html">المعرفة</a></li>
+         <li aria-current="page">مكتبة القارئ</li>
+         </ol>
+         <h1 data-split>مكتبة القارئ</h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">قائمة قصيرة أفضل من قائمة طويلة لا تُقرأ. هذه كتب مرتبة بحسب الموضوع، مع المستوى المناسب لكل منها.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم المعرفة">
+         <div class="container">
+         <ul>
+         <li><a href="articles.html">المقالات</a></li>
+         <li><a href="doubts.html">بنك الشبهات والردود</a></li>
+         <li><a href="glossary.html">معجم المصطلحات</a></li>
+         <li><a href="library.html" aria-current="page">مكتبة القارئ</a></li>
+         <li><a href="ask.html">اسأل بصائر</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-note ">
+         <div class="container">
+         <div class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-note">
+         <i class="fa-light fa-circle-info" aria-hidden="true"></i>
+         <p>ذكر الكتاب هنا لا يعني موافقتنا على كل ما فيه. لا نرفع ملفات الكتب احترامًا لحقوق أصحابها، وتجدها لدى دور النشر والمكتبات.</p>
+         </div>
+         </div>
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <div class="bsr-note">
-                     <i class="fa-light fa-circle-info" aria-hidden="true"></i>
-                     <p>ذكر الكتاب هنا لا يعني موافقتنا على كل ما فيه. لا نرفع ملفات الكتب احترامًا لحقوق أصحابها، وتجدها لدى دور النشر والمكتبات.</p>
-                     </div>
-                     <h2>أدلة الإيمان واليقين</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الكتاب</th><th scope="col">المؤلف</th><th scope="col">المستوى</th><th scope="col">لماذا تقرؤه؟</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">قصة الإيمان بين الفلسفة والعلم والقرآن</th><td>نديم الجسر</td><td>مبتدئ</td><td>حوار ممتع بين شيخ وطالب متحير</td></tr>
-                     <tr><th scope="row">المنقذ من الضلال</th><td>أبو حامد الغزالي</td><td>مبتدئ</td><td>سيرة شك انتهت إلى يقين</td></tr>
-                     <tr><th scope="row">الاقتصاد في الاعتقاد</th><td>أبو حامد الغزالي</td><td>متقدم</td><td>بناء الأدلة العقلية على أصول العقيدة</td></tr>
-                     <tr><th scope="row">درء تعارض العقل والنقل</th><td>ابن تيمية</td><td>متخصص</td><td>مرجع كبير في العلاقة بين العقل والوحي</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <h2>القرآن والنبوة</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الكتاب</th><th scope="col">المؤلف</th><th scope="col">المستوى</th><th scope="col">لماذا تقرؤه؟</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">النبأ العظيم</th><td>محمد عبد الله دراز</td><td>متوسط</td><td>نظرات في مصدر القرآن وإعجازه</td></tr>
-                     <tr><th scope="row">الظاهرة القرآنية</th><td>مالك بن نبي</td><td>متوسط</td><td>دراسة تحليلية لظاهرة الوحي</td></tr>
-                     <tr><th scope="row">البرهان في علوم القرآن</th><td>بدر الدين الزركشي</td><td>متخصص</td><td>موسوعة في علوم القرآن</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <h2>السنة وحجيتها</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الكتاب</th><th scope="col">المؤلف</th><th scope="col">المستوى</th><th scope="col">لماذا تقرؤه؟</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">السنة ومكانتها في التشريع الإسلامي</th><td>مصطفى السباعي</td><td>متوسط</td><td>جواب جامع عن شبهات إنكار السنة</td></tr>
-                     <tr><th scope="row">دراسات في الحديث النبوي وتاريخ تدوينه</th><td>محمد مصطفى الأعظمي</td><td>متقدم</td><td>تتبع تاريخي لكتابة الحديث</td></tr>
-                     <tr><th scope="row">الرسالة</th><td>الإمام الشافعي</td><td>متخصص</td><td>أول تأصيل لأصول الفهم والاستدلال</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <h2>نقد المادية والعلموية</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الكتاب</th><th scope="col">المؤلف</th><th scope="col">المستوى</th><th scope="col">لماذا تقرؤه؟</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">الفلسفة المادية وتفكيك الإنسان</th><td>عبد الوهاب المسيري</td><td>متوسط</td><td>أثر المادية في صورة الإنسان</td></tr>
-                     <tr><th scope="row">Where the Conflict Really Lies</th><td>Alvin Plantinga</td><td>متقدم</td><td>مناقشة فلسفية لدعوى تعارض العلم والدين</td></tr>
-                     <tr><th scope="row">Mind and Cosmos</th><td>Thomas Nagel</td><td>متقدم</td><td>نقد للمادية من فيلسوف ملحد</td></tr>
-                     <tr><th scope="row">God's Undertaker</th><td>John Lennox</td><td>مبتدئ</td><td>هل دفن العلم فكرة الإله؟</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <h2>التفكير والحوار</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الكتاب</th><th scope="col">المؤلف</th><th scope="col">المستوى</th><th scope="col">لماذا تقرؤه؟</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">المغالطات المنطقية</th><td>عادل مصطفى</td><td>مبتدئ</td><td>دليل واضح لأخطاء الاستدلال الشائعة</td></tr>
-                     <tr><th scope="row">التواصل الأسري</th><td>عبد الكريم بكار</td><td>مبتدئ</td><td>أفكار عملية لحوار أفضل في البيت</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <h2>إصدارات بصائر</h2>
-                     <div class="bsr-soon">
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>المكتبة الإلكترونية</h3>
-                     <p>هنا ننشر بحوث الهيئة وكتيباتها للقراءة والتحميل بعد صدورها.</p>
-                     </div>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم المعرفة">
-                     <h2>المعرفة</h2>
-                     <ul>
-                     <li><a href="articles.html">المقالات</a></li>
-                     <li><a href="doubts.html">بنك الشبهات والردود</a></li>
-                     <li><a href="glossary.html">معجم المصطلحات</a></li>
-                     <li><a href="library.html" aria-current="page">مكتبة القارئ</a></li>
-                     <li><a href="ask.html">اسأل بصائر</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-s is-books ">
+         <div class="container">
+         <header class="bsr-sh">
+         <h2 data-split>أدلة الإيمان واليقين</h2>
+         </header>
+         <ul class="bsr-bks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-bk c0" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>قصة الإيمان بين الفلسفة والعلم والقرآن</b><small>نديم الجسر</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">مبتدئ</span>
+         <h3>قصة الإيمان بين الفلسفة والعلم والقرآن</h3>
+         <p class="bsr-bk-a">نديم الجسر</p>
+         <p>حوار ممتع بين شيخ وطالب متحير</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-bk c1" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>المنقذ من الضلال</b><small>أبو حامد الغزالي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">مبتدئ</span>
+         <h3>المنقذ من الضلال</h3>
+         <p class="bsr-bk-a">أبو حامد الغزالي</p>
+         <p>سيرة شك انتهت إلى يقين</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <div class="bsr-bk c2" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>الاقتصاد في الاعتقاد</b><small>أبو حامد الغزالي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متقدم</span>
+         <h3>الاقتصاد في الاعتقاد</h3>
+         <p class="bsr-bk-a">أبو حامد الغزالي</p>
+         <p>بناء الأدلة العقلية على أصول العقيدة</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <div class="bsr-bk c3" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>درء تعارض العقل والنقل</b><small>ابن تيمية</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متخصص</span>
+         <h3>درء تعارض العقل والنقل</h3>
+         <p class="bsr-bk-a">ابن تيمية</p>
+         <p>مرجع كبير في العلاقة بين العقل والوحي</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-books is-cream">
+         <div class="container">
+         <header class="bsr-sh">
+         <h2 data-split>القرآن والنبوة</h2>
+         </header>
+         <ul class="bsr-bks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-bk c1" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>النبأ العظيم</b><small>محمد عبد الله دراز</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متوسط</span>
+         <h3>النبأ العظيم</h3>
+         <p class="bsr-bk-a">محمد عبد الله دراز</p>
+         <p>نظرات في مصدر القرآن وإعجازه</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-bk c2" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>الظاهرة القرآنية</b><small>مالك بن نبي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متوسط</span>
+         <h3>الظاهرة القرآنية</h3>
+         <p class="bsr-bk-a">مالك بن نبي</p>
+         <p>دراسة تحليلية لظاهرة الوحي</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <div class="bsr-bk c3" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>البرهان في علوم القرآن</b><small>بدر الدين الزركشي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متخصص</span>
+         <h3>البرهان في علوم القرآن</h3>
+         <p class="bsr-bk-a">بدر الدين الزركشي</p>
+         <p>موسوعة في علوم القرآن</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-books ">
+         <div class="container">
+         <header class="bsr-sh">
+         <h2 data-split>السنة وحجيتها</h2>
+         </header>
+         <ul class="bsr-bks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-bk c2" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>السنة ومكانتها في التشريع الإسلامي</b><small>مصطفى السباعي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متوسط</span>
+         <h3>السنة ومكانتها في التشريع الإسلامي</h3>
+         <p class="bsr-bk-a">مصطفى السباعي</p>
+         <p>جواب جامع عن شبهات إنكار السنة</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-bk c3" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>دراسات في الحديث النبوي وتاريخ تدوينه</b><small>محمد مصطفى الأعظمي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متقدم</span>
+         <h3>دراسات في الحديث النبوي وتاريخ تدوينه</h3>
+         <p class="bsr-bk-a">محمد مصطفى الأعظمي</p>
+         <p>تتبع تاريخي لكتابة الحديث</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <div class="bsr-bk c0" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>الرسالة</b><small>الإمام الشافعي</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متخصص</span>
+         <h3>الرسالة</h3>
+         <p class="bsr-bk-a">الإمام الشافعي</p>
+         <p>أول تأصيل لأصول الفهم والاستدلال</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-books is-cream">
+         <div class="container">
+         <header class="bsr-sh">
+         <h2 data-split>نقد المادية والعلموية</h2>
+         </header>
+         <ul class="bsr-bks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-bk c3" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>الفلسفة المادية وتفكيك الإنسان</b><small>عبد الوهاب المسيري</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متوسط</span>
+         <h3>الفلسفة المادية وتفكيك الإنسان</h3>
+         <p class="bsr-bk-a">عبد الوهاب المسيري</p>
+         <p>أثر المادية في صورة الإنسان</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-bk c0" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>Where the Conflict Really Lies</b><small>Alvin Plantinga</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متقدم</span>
+         <h3>Where the Conflict Really Lies</h3>
+         <p class="bsr-bk-a">Alvin Plantinga</p>
+         <p>مناقشة فلسفية لدعوى تعارض العلم والدين</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <div class="bsr-bk c1" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>Mind and Cosmos</b><small>Thomas Nagel</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">متقدم</span>
+         <h3>Mind and Cosmos</h3>
+         <p class="bsr-bk-a">Thomas Nagel</p>
+         <p>نقد للمادية من فيلسوف ملحد</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.46s">
+         <div class="bsr-bk c2" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>God's Undertaker</b><small>John Lennox</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">مبتدئ</span>
+         <h3>God's Undertaker</h3>
+         <p class="bsr-bk-a">John Lennox</p>
+         <p>هل دفن العلم فكرة الإله؟</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-books ">
+         <div class="container">
+         <header class="bsr-sh">
+         <h2 data-split>التفكير والحوار</h2>
+         </header>
+         <ul class="bsr-bks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-bk c1" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>المغالطات المنطقية</b><small>عادل مصطفى</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">مبتدئ</span>
+         <h3>المغالطات المنطقية</h3>
+         <p class="bsr-bk-a">عادل مصطفى</p>
+         <p>دليل واضح لأخطاء الاستدلال الشائعة</p>
+         </div>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-bk c2" aria-hidden="true"><div><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span><b>التواصل الأسري</b><small>عبد الكريم بكار</small></div></div>
+         <div class="bsr-bk-tx">
+         <span class="bsr-tag">مبتدئ</span>
+         <h3>التواصل الأسري</h3>
+         <p class="bsr-bk-a">عبد الكريم بكار</p>
+         <p>أفكار عملية لحوار أفضل في البيت</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-soon">
+         <div class="bsr-mq" aria-hidden="true"><div><span>المكتبة الإلكترونية</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>المكتبة الإلكترونية</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>المكتبة الإلكترونية</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>المكتبة الإلكترونية</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>المكتبة الإلكترونية</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>المكتبة الإلكترونية</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></div></div>
+         <div class="container">
+         <h2 data-split>إصدارات بصائر</h2>
+         <div class="bsr-sn wow zoomIn" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-sn-b"><i></i>قريبًا</span>
+         <h3>المكتبة الإلكترونية</h3>
+         <p>هنا ننشر بحوث الهيئة وكتيباتها للقراءة والتحميل بعد صدورها.</p>
          </div>
 
-         <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         </div>
          </section>
+
+         <section class="bsr-band">
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
+         </section>
+
+         <a class="bsr-next-p" href="ask.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/lighthouse.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>اسأل بصائر</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -607,12 +758,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

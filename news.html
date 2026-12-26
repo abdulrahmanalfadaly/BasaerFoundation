@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,92 +378,133 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="media.html">الإعلام</a></li>
-               <li aria-current="page">البيانات والأخبار</li>
-               </ol>
-               <h1>البيانات والأخبار</h1>
-               <p class="bsr-hero-lead">المؤسسة الرصينة تُعلن وتوثق وتُراجع. هنا نضع ما يصدر عن الهيئة رسميًا.</p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/broadcast.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="media.html">الإعلام</a></li>
+         <li aria-current="page">البيانات والأخبار</li>
+         </ol>
+         <h1 data-split>البيانات والأخبار</h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">المؤسسة الرصينة تُعلن وتوثق وتُراجع. هنا نضع ما يصدر عن الهيئة رسميًا.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم الإعلام">
+         <div class="container">
+         <ul>
+         <li><a href="media.html">نظرة عامة</a></li>
+         <li><a href="documentaries.html">البرامج الوثائقية</a></li>
+         <li><a href="videos.html">الفيديوهات</a></li>
+         <li><a href="podcast.html">بودكاست بصائر</a></li>
+         <li><a href="campaigns.html">الحملات العالمية</a></li>
+         <li><a href="news.html" aria-current="page">البيانات والأخبار</a></li>
+         <li><a href="events.html">الفعاليات والمؤتمرات</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-photo ">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>آخر <span class="bsr-u">الأخبار<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ul class="bsr-pcs n2">
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-pc-img"><img src="assets/img/event/event-thumb-1.jpg" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-calendar-check" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">فعالية</span>
+         <h3><a href="events.html">ندوة عن الإلحاد مع الدكتور هيثم طلعت</a></h3>
+         <p>ماليزيا، 8 ديسمبر 2025.</p>
+         <span class="bsr-more" aria-hidden="true">انتقل إلى الصفحة<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-pc-img"><img src="assets/img/event/event-thumb-2.jpg" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-flag" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">تأسيس</span>
+         <h3><a href="events.html">افتتاح هيئة بصائر العالمية</a></h3>
+         <p>مصر، 12 أغسطس 2024.</p>
+         <span class="bsr-more" aria-hidden="true">انتقل إلى الصفحة<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         <div class="bsr-tail bsr-content wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-soon">
+         <span class="bsr-tag">قريبًا</span>
+         <h3>أرشيف الأخبار والبيانات</h3>
+         <p>نضيف هنا تفاصيل الفعاليات وصورها، والبيانات الرسمية عند صدورها.</p>
+         </div>
+         </div>
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <h2>آخر الأخبار</h2>
-                     <ul class="bsr-cards">
-                     <li class="bsr-card">
-                     <i class="fa-light fa-calendar-check" aria-hidden="true"></i>
-                     <span class="bsr-tag">فعالية</span>
-                     <h3><a href="events.html">ندوة عن الإلحاد مع الدكتور هيثم طلعت</a></h3>
-                     <p>ماليزيا، 8 ديسمبر 2025.</p>
-                     <span class="bsr-more" aria-hidden="true">انتقل إلى الصفحة<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
-                     </li>
-                     <li class="bsr-card">
-                     <i class="fa-light fa-flag" aria-hidden="true"></i>
-                     <span class="bsr-tag">تأسيس</span>
-                     <h3><a href="events.html">افتتاح هيئة بصائر العالمية</a></h3>
-                     <p>مصر، 12 أغسطس 2024.</p>
-                     <span class="bsr-more" aria-hidden="true">انتقل إلى الصفحة<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
-                     </li>
-                     </ul>
-                     <div class="bsr-soon">
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>أرشيف الأخبار والبيانات</h3>
-                     <p>نضيف هنا تفاصيل الفعاليات وصورها، والبيانات الرسمية عند صدورها.</p>
-                     </div>
-                     <h2>ماذا ننشر في هذا القسم؟</h2>
-                     <ul>
-                     <li>بيانات رسمية حول القضايا الفكرية.</li>
-                     <li>تقارير الأنشطة والإنجازات.</li>
-                     <li>توثيق المؤتمرات والفعاليات.</li>
-                     <li>توضيحات عند وقوع لبس أو سوء فهم.</li>
-                     </ul>
-                     <div class="bsr-note">
-                     <i class="fa-light fa-badge-check" aria-hidden="true"></i>
-                     <p>ما لم يُنشر في هذا الموقع أو في حسابات الهيئة المذكورة أسفل الصفحة فلا يُعد بيانًا رسميًا صادرًا عنها.</p>
-                     </div>
-                     <h2>للإعلاميين</h2>
-                     <p>لطلب تصريح أو مقابلة أو التحقق من خبر، راسلنا على <a href="mailto:basaerfoundation.org@gmail.com">basaerfoundation.org@gmail.com</a> واذكر اسم المؤسسة الإعلامية والموعد المطلوب.</p>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم الإعلام">
-                     <h2>الإعلام</h2>
-                     <ul>
-                     <li><a href="media.html">نظرة عامة</a></li>
-                     <li><a href="documentaries.html">البرامج الوثائقية</a></li>
-                     <li><a href="videos.html">الفيديوهات</a></li>
-                     <li><a href="podcast.html">بودكاست بصائر</a></li>
-                     <li><a href="campaigns.html">الحملات العالمية</a></li>
-                     <li><a href="news.html" aria-current="page">البيانات والأخبار</a></li>
-                     <li><a href="events.html">الفعاليات والمؤتمرات</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-s is-split is-cream">
+         <div class="container">
+         <div class="bsr-two">
+         <div class="bsr-fig f-gold wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-fig-1"><div data-drift="34"><img src="assets/img/pages/globe.webp" alt="" loading="lazy"></div></div>
+         <span class="bsr-fig-star" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
          </div>
+         <div class="bsr-two-tx bsr-content">
+         <h2 data-split>ماذا ننشر في هذا القسم؟</h2>
+         <div class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <ul class="bsr-ticks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">بيانات رسمية حول القضايا الفكرية.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.18s">تقارير الأنشطة والإنجازات.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.26s">توثيق المؤتمرات والفعاليات.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">توضيحات عند وقوع لبس أو سوء فهم.</li>
+         </ul>
+         <div class="bsr-note">
+         <i class="fa-light fa-badge-check" aria-hidden="true"></i>
+         <p>ما لم يُنشر في هذا الموقع أو في حسابات الهيئة المذكورة أسفل الصفحة فلا يُعد بيانًا رسميًا صادرًا عنها.</p>
+         </div>
+         </div>
+         </div>
+         </div>
+         </div>
+         </section>
+
+         <section class="bsr-s is-cta ">
+         <div class="container">
+         <div class="bsr-box">
+         <div class="bsr-box-tx wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2 data-split>للإعلاميين</h2>
+         <p>لطلب تصريح أو مقابلة أو التحقق من خبر، راسلنا على <a href="mailto:basaerfoundation.org@gmail.com">basaerfoundation.org@gmail.com</a> واذكر اسم المؤسسة الإعلامية والموعد المطلوب.</p>
+         <a class="bsr-btn is-light" href="contact.html">راسلنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         <div class="bsr-box-img wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s"><div data-drift="24"><img src="assets/img/pages/listening.webp" alt="" loading="lazy"></div></div>
+         </div>
+         </div>
+         </section>
 
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
+
+         <a class="bsr-next-p" href="events.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/gate.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>الفعاليات والمؤتمرات</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -568,12 +611,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

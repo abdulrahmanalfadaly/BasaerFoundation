@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,220 +378,229 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="articles.html">المعرفة</a></li>
-               <li aria-current="page">معجم المصطلحات</li>
-               </ol>
-               <h1>معجم المصطلحات</h1>
-               <p class="bsr-hero-lead">نصف الخلاف خلاف على الألفاظ. هذه تعريفات مختصرة لأكثر المصطلحات ورودًا في هذا الموقع وفي النقاشات المعاصرة.</p>
-            </div>
-         </section>
-
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <div class="bsr-tools" data-filter-tools>
-                     <input type="search" placeholder="ابحث عن مصطلح" aria-label="ابحث في المصطلحات">
-                     <div class="bsr-filters">
-                     <button type="button" data-cat="" aria-pressed="true">الكل</button>
-                     <button type="button" data-cat="مذاهب" aria-pressed="false">مذاهب وتيارات</button>
-                     <button type="button" data-cat="فلسفة" aria-pressed="false">فلسفة ومنطق</button>
-                     <button type="button" data-cat="شرعي" aria-pressed="false">مصطلحات شرعية</button>
-                     <button type="button" data-cat="نفس" aria-pressed="false">نفس ومجتمع</button>
-                     </div>
-                     </div>
-                     <p class="bsr-empty" data-filter-empty hidden>لا يوجد مصطلح بهذه الكلمة.</p>
-                     <dl class="bsr-terms" data-filter-list>
-                     <div data-cat="مذاهب">
-                     <dt>الإلحاد<span lang="en" dir="ltr">Atheism</span></dt>
-                     <dd>إنكار وجود الله. ويُفرق بعضهم بين من يجزم بالنفي ومن يكتفي بعدم الاعتقاد.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>اللاأدرية<span lang="en" dir="ltr">Agnosticism</span></dt>
-                     <dd>القول بأن وجود الله مسألة لا يُعرف جوابها، أو لا يمكن معرفته.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>الربوبية<span lang="en" dir="ltr">Deism</span></dt>
-                     <dd>الإيمان بخالق للكون مع إنكار الوحي والنبوات.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>اللادينية<span lang="en" dir="ltr">Irreligion</span></dt>
-                     <dd>وصف عام لمن لا ينتمي إلى دين. ولا يعني بالضرورة إنكار وجود الله.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>المادية<span lang="en" dir="ltr">Materialism</span></dt>
-                     <dd>القول بأن المادة هي الموجود الوحيد، وأن العقل والأخلاق من نواتجها.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>العلموية<span lang="en" dir="ltr">Scientism</span></dt>
-                     <dd>الاعتقاد بأن العلم التجريبي هو الطريق الوحيد إلى المعرفة. وهي موقف فلسفي وليست نتيجة علمية.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>العدمية<span lang="en" dir="ltr">Nihilism</span></dt>
-                     <dd>القول بأن الحياة بلا معنى ولا غاية ولا قيمة موضوعية.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>الوجودية<span lang="en" dir="ltr">Existentialism</span></dt>
-                     <dd>تيار فلسفي يركز على حرية الفرد ومسؤوليته في صنع معناه. منه المؤمن ومنه الملحد.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>الباطنية<span lang="en" dir="ltr">Esotericism</span></dt>
-                     <dd>القول بأن للنصوص معنى خفيًا يخالف ظاهرها ولا يدركه إلا خاصة.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>الشحرورية</dt>
-                     <dd>القراءة المنسوبة إلى محمد شحرور، وتقوم على فصل القرآن عن بقية الكتاب، وعدم الإلزام بالسنة. <a href="shahrouri.html">التفاصيل</a></dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>القرآنيون</dt>
-                     <dd>من يكتفون بالقرآن ويردون الاحتجاج بالسنة.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>الحداثة<span lang="en" dir="ltr">Modernity</span></dt>
-                     <dd>مرحلة فكرية تجعل العقل الإنساني والتقدم مرجعًا أعلى، وتعيد النظر في الموروث على هذا الأساس.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>ما بعد الحداثة<span lang="en" dir="ltr">Postmodernism</span></dt>
-                     <dd>تيار يشكك في وجود حقائق كلية وتفسيرات شاملة، ومنها ما قررته الحداثة نفسها.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>النسبية الأخلاقية<span lang="en" dir="ltr">Moral relativism</span></dt>
-                     <dd>القول بأن الخير والشر يختلفان باختلاف الأفراد أو الثقافات، ولا معيار فوقها.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>الهرمنيوطيقا<span lang="en" dir="ltr">Hermeneutics</span></dt>
-                     <dd>نظرية فهم النصوص وتأويلها. <a href="article-hermeneutics.html">شرح مبسط</a></dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>نظرية المعرفة<span lang="en" dir="ltr">Epistemology</span></dt>
-                     <dd>فرع من الفلسفة يبحث في مصادر المعرفة وحدودها وكيف نبرر ما نعتقده.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>السببية<span lang="en" dir="ltr">Causality</span></dt>
-                     <dd>العلاقة بين السبب ونتيجته. وعليها يقوم العلم والاستدلال على الخالق معًا.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>التسلسل<span lang="en" dir="ltr">Infinite regress</span></dt>
-                     <dd>أن يعتمد كل شيء على شيء قبله بلا بداية.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>الضبط الدقيق<span lang="en" dir="ltr">Fine-tuning</span></dt>
-                     <dd>ملاحظة أن ثوابت الكون تقع في مدى ضيق يسمح بوجود الحياة.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>عبء الإثبات<span lang="en" dir="ltr">Burden of proof</span></dt>
-                     <dd>القاعدة التي تجعل الدليل على صاحب الدعوى، سواء كانت إثباتًا أو نفيًا.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>رجل القش<span lang="en" dir="ltr">Straw man</span></dt>
-                     <dd>مغالطة تنسب إلى الخصم قولًا ضعيفًا لم يقله، ثم ترد عليه.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>الشخصنة<span lang="en" dir="ltr">Ad hominem</span></dt>
-                     <dd>مغالطة تهاجم القائل بدل مناقشة القول.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>الفطرة</dt>
-                     <dd>ما خُلق عليه الإنسان من استعداد لمعرفة ربه والميل إلى الحق.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>اليقين</dt>
-                     <dd>العلم الجازم الذي لا يزول بالتشكيك. وهو درجات يزيد بالعلم والعمل.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>الشبهة</dt>
-                     <dd>ما يلتبس فيه الحق بالباطل فيظنه الناظر حقًا.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>السنة</dt>
-                     <dd>ما نُقل عن النبي ﷺ من قول أو فعل أو تقرير.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>الإسناد</dt>
-                     <dd>سلسلة الرواة الذين نقلوا الخبر واحدًا عن آخر.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>المتن</dt>
-                     <dd>نص الحديث الذي ينتهي إليه الإسناد.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>المتواتر</dt>
-                     <dd>ما رواه جمع عن جمع يستحيل في العادة اتفاقهم على الكذب.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>الآحاد</dt>
-                     <dd>ما لم يبلغ حد التواتر. ومنه الصحيح والحسن والضعيف.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>المحكم والمتشابه</dt>
-                     <dd>المحكم ما اتضح معناه، والمتشابه ما احتمل أكثر من معنى فيُرد إلى المحكم.</dd>
-                     </div>
-                     <div data-cat="شرعي">
-                     <dt>أسباب النزول</dt>
-                     <dd>الوقائع التي نزلت فيها الآيات، وتعين على فهمها.</dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>التناسخ<span lang="en" dir="ltr">Reincarnation</span></dt>
-                     <dd>الاعتقاد بانتقال الروح بعد الموت إلى جسد آخر. <a href="article-karma.html">نقد الفكرة</a></dd>
-                     </div>
-                     <div data-cat="مذاهب">
-                     <dt>الكارما<span lang="en" dir="ltr">Karma</span></dt>
-                     <dd>الاعتقاد بأن أفعال حياة سابقة تحدد حال الإنسان في حياته الحالية.</dd>
-                     </div>
-                     <div data-cat="فلسفة">
-                     <dt>الفيض<span lang="en" dir="ltr">Emanation</span></dt>
-                     <dd>تصور فلسفي يرى أن الموجودات صدرت عن الأول صدورًا لازمًا، لا بخلق وإرادة.</dd>
-                     </div>
-                     <div data-cat="نفس">
-                     <dt>الوسواس القهري الديني<span lang="en" dir="ltr">Scrupulosity</span></dt>
-                     <dd>أفكار ملحة مزعجة حول العقيدة أو العبادة مع أفعال متكررة لتخفيف القلق. حالة نفسية قابلة للعلاج. <a href="article-doubt-waswas.html">اقرأ المزيد</a></dd>
-                     </div>
-                     <div data-cat="نفس">
-                     <dt>غرفة الصدى<span lang="en" dir="ltr">Echo chamber</span></dt>
-                     <dd>بيئة رقمية لا يسمع فيها الإنسان إلا ما يشبه رأيه فيظنه رأي الجميع.</dd>
-                     </div>
-                     <div data-cat="نفس">
-                     <dt>الانحياز التأكيدي<span lang="en" dir="ltr">Confirmation bias</span></dt>
-                     <dd>ميل الإنسان إلى تصديق ما يوافق رأيه وإهمال ما يخالفه.</dd>
-                     </div>
-                     </dl>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم المعرفة">
-                     <h2>المعرفة</h2>
-                     <ul>
-                     <li><a href="articles.html">المقالات</a></li>
-                     <li><a href="doubts.html">بنك الشبهات والردود</a></li>
-                     <li><a href="glossary.html" aria-current="page">معجم المصطلحات</a></li>
-                     <li><a href="library.html">مكتبة القارئ</a></li>
-                     <li><a href="ask.html">اسأل بصائر</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/mushaf.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
          </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="articles.html">المعرفة</a></li>
+         <li aria-current="page">معجم المصطلحات</li>
+         </ol>
+         <h1 data-split>معجم المصطلحات</h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">نصف الخلاف خلاف على الألفاظ. هذه تعريفات مختصرة لأكثر المصطلحات ورودًا في هذا الموقع وفي النقاشات المعاصرة.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم المعرفة">
+         <div class="container">
+         <ul>
+         <li><a href="articles.html">المقالات</a></li>
+         <li><a href="doubts.html">بنك الشبهات والردود</a></li>
+         <li><a href="glossary.html" aria-current="page">معجم المصطلحات</a></li>
+         <li><a href="library.html">مكتبة القارئ</a></li>
+         <li><a href="ask.html">اسأل بصائر</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-list is-cream">
+         <div class="container">
+         <div class="bsr-list">
+         <div class="bsr-tools" data-filter-tools>
+         <input type="search" placeholder="ابحث عن مصطلح" aria-label="ابحث في المصطلحات">
+         <div class="bsr-filters">
+         <button type="button" data-cat="" aria-pressed="true">الكل</button>
+         <button type="button" data-cat="مذاهب" aria-pressed="false">مذاهب وتيارات</button>
+         <button type="button" data-cat="فلسفة" aria-pressed="false">فلسفة ومنطق</button>
+         <button type="button" data-cat="شرعي" aria-pressed="false">مصطلحات شرعية</button>
+         <button type="button" data-cat="نفس" aria-pressed="false">نفس ومجتمع</button>
+         </div>
+         </div>
+         <p class="bsr-empty" data-filter-empty hidden>لا يوجد مصطلح بهذه الكلمة.</p>
+         <dl class="bsr-terms" data-filter-list>
+         <div data-cat="مذاهب">
+         <dt>الإلحاد<span lang="en" dir="ltr">Atheism</span></dt>
+         <dd>إنكار وجود الله. ويُفرق بعضهم بين من يجزم بالنفي ومن يكتفي بعدم الاعتقاد.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>اللاأدرية<span lang="en" dir="ltr">Agnosticism</span></dt>
+         <dd>القول بأن وجود الله مسألة لا يُعرف جوابها، أو لا يمكن معرفته.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>الربوبية<span lang="en" dir="ltr">Deism</span></dt>
+         <dd>الإيمان بخالق للكون مع إنكار الوحي والنبوات.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>اللادينية<span lang="en" dir="ltr">Irreligion</span></dt>
+         <dd>وصف عام لمن لا ينتمي إلى دين. ولا يعني بالضرورة إنكار وجود الله.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>المادية<span lang="en" dir="ltr">Materialism</span></dt>
+         <dd>القول بأن المادة هي الموجود الوحيد، وأن العقل والأخلاق من نواتجها.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>العلموية<span lang="en" dir="ltr">Scientism</span></dt>
+         <dd>الاعتقاد بأن العلم التجريبي هو الطريق الوحيد إلى المعرفة. وهي موقف فلسفي وليست نتيجة علمية.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>العدمية<span lang="en" dir="ltr">Nihilism</span></dt>
+         <dd>القول بأن الحياة بلا معنى ولا غاية ولا قيمة موضوعية.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>الوجودية<span lang="en" dir="ltr">Existentialism</span></dt>
+         <dd>تيار فلسفي يركز على حرية الفرد ومسؤوليته في صنع معناه. منه المؤمن ومنه الملحد.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>الباطنية<span lang="en" dir="ltr">Esotericism</span></dt>
+         <dd>القول بأن للنصوص معنى خفيًا يخالف ظاهرها ولا يدركه إلا خاصة.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>الشحرورية</dt>
+         <dd>القراءة المنسوبة إلى محمد شحرور، وتقوم على فصل القرآن عن بقية الكتاب، وعدم الإلزام بالسنة. <a href="shahrouri.html">التفاصيل</a></dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>القرآنيون</dt>
+         <dd>من يكتفون بالقرآن ويردون الاحتجاج بالسنة.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>الحداثة<span lang="en" dir="ltr">Modernity</span></dt>
+         <dd>مرحلة فكرية تجعل العقل الإنساني والتقدم مرجعًا أعلى، وتعيد النظر في الموروث على هذا الأساس.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>ما بعد الحداثة<span lang="en" dir="ltr">Postmodernism</span></dt>
+         <dd>تيار يشكك في وجود حقائق كلية وتفسيرات شاملة، ومنها ما قررته الحداثة نفسها.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>النسبية الأخلاقية<span lang="en" dir="ltr">Moral relativism</span></dt>
+         <dd>القول بأن الخير والشر يختلفان باختلاف الأفراد أو الثقافات، ولا معيار فوقها.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>الهرمنيوطيقا<span lang="en" dir="ltr">Hermeneutics</span></dt>
+         <dd>نظرية فهم النصوص وتأويلها. <a href="article-hermeneutics.html">شرح مبسط</a></dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>نظرية المعرفة<span lang="en" dir="ltr">Epistemology</span></dt>
+         <dd>فرع من الفلسفة يبحث في مصادر المعرفة وحدودها وكيف نبرر ما نعتقده.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>السببية<span lang="en" dir="ltr">Causality</span></dt>
+         <dd>العلاقة بين السبب ونتيجته. وعليها يقوم العلم والاستدلال على الخالق معًا.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>التسلسل<span lang="en" dir="ltr">Infinite regress</span></dt>
+         <dd>أن يعتمد كل شيء على شيء قبله بلا بداية.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>الضبط الدقيق<span lang="en" dir="ltr">Fine-tuning</span></dt>
+         <dd>ملاحظة أن ثوابت الكون تقع في مدى ضيق يسمح بوجود الحياة.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>عبء الإثبات<span lang="en" dir="ltr">Burden of proof</span></dt>
+         <dd>القاعدة التي تجعل الدليل على صاحب الدعوى، سواء كانت إثباتًا أو نفيًا.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>رجل القش<span lang="en" dir="ltr">Straw man</span></dt>
+         <dd>مغالطة تنسب إلى الخصم قولًا ضعيفًا لم يقله، ثم ترد عليه.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>الشخصنة<span lang="en" dir="ltr">Ad hominem</span></dt>
+         <dd>مغالطة تهاجم القائل بدل مناقشة القول.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>الفطرة</dt>
+         <dd>ما خُلق عليه الإنسان من استعداد لمعرفة ربه والميل إلى الحق.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>اليقين</dt>
+         <dd>العلم الجازم الذي لا يزول بالتشكيك. وهو درجات يزيد بالعلم والعمل.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>الشبهة</dt>
+         <dd>ما يلتبس فيه الحق بالباطل فيظنه الناظر حقًا.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>السنة</dt>
+         <dd>ما نُقل عن النبي ﷺ من قول أو فعل أو تقرير.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>الإسناد</dt>
+         <dd>سلسلة الرواة الذين نقلوا الخبر واحدًا عن آخر.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>المتن</dt>
+         <dd>نص الحديث الذي ينتهي إليه الإسناد.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>المتواتر</dt>
+         <dd>ما رواه جمع عن جمع يستحيل في العادة اتفاقهم على الكذب.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>الآحاد</dt>
+         <dd>ما لم يبلغ حد التواتر. ومنه الصحيح والحسن والضعيف.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>المحكم والمتشابه</dt>
+         <dd>المحكم ما اتضح معناه، والمتشابه ما احتمل أكثر من معنى فيُرد إلى المحكم.</dd>
+         </div>
+         <div data-cat="شرعي">
+         <dt>أسباب النزول</dt>
+         <dd>الوقائع التي نزلت فيها الآيات، وتعين على فهمها.</dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>التناسخ<span lang="en" dir="ltr">Reincarnation</span></dt>
+         <dd>الاعتقاد بانتقال الروح بعد الموت إلى جسد آخر. <a href="article-karma.html">نقد الفكرة</a></dd>
+         </div>
+         <div data-cat="مذاهب">
+         <dt>الكارما<span lang="en" dir="ltr">Karma</span></dt>
+         <dd>الاعتقاد بأن أفعال حياة سابقة تحدد حال الإنسان في حياته الحالية.</dd>
+         </div>
+         <div data-cat="فلسفة">
+         <dt>الفيض<span lang="en" dir="ltr">Emanation</span></dt>
+         <dd>تصور فلسفي يرى أن الموجودات صدرت عن الأول صدورًا لازمًا، لا بخلق وإرادة.</dd>
+         </div>
+         <div data-cat="نفس">
+         <dt>الوسواس القهري الديني<span lang="en" dir="ltr">Scrupulosity</span></dt>
+         <dd>أفكار ملحة مزعجة حول العقيدة أو العبادة مع أفعال متكررة لتخفيف القلق. حالة نفسية قابلة للعلاج. <a href="article-doubt-waswas.html">اقرأ المزيد</a></dd>
+         </div>
+         <div data-cat="نفس">
+         <dt>غرفة الصدى<span lang="en" dir="ltr">Echo chamber</span></dt>
+         <dd>بيئة رقمية لا يسمع فيها الإنسان إلا ما يشبه رأيه فيظنه رأي الجميع.</dd>
+         </div>
+         <div data-cat="نفس">
+         <dt>الانحياز التأكيدي<span lang="en" dir="ltr">Confirmation bias</span></dt>
+         <dd>ميل الإنسان إلى تصديق ما يوافق رأيه وإهمال ما يخالفه.</dd>
+         </div>
+         </dl>
+         </div>
+         </div>
+         </section>
 
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
+
+         <a class="bsr-next-p" href="library.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/desk.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>مكتبة القارئ</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -696,6 +707,7 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>

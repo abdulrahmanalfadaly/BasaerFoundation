@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,104 +378,171 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="media.html">الإعلام</a></li>
-               <li aria-current="page">الفعاليات والمؤتمرات</li>
-               </ol>
-               <h1>الفعاليات والمؤتمرات: حين يلتقي الفكر بالحوار</h1>
-               <p class="bsr-hero-lead">المؤتمر ليس مجرد تجمع، بل مساحة لصناعة الوعي وتبادل الخبرة بين الباحثين والدعاة.</p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/gate.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="media.html">الإعلام</a></li>
+         <li aria-current="page">الفعاليات والمؤتمرات</li>
+         </ol>
+         <h1 data-split>الفعاليات والمؤتمرات<span class="bsr-hero-sub">حين يلتقي الفكر بالحوار</span></h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">المؤتمر ليس مجرد تجمع، بل مساحة لصناعة الوعي وتبادل الخبرة بين الباحثين والدعاة.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم الإعلام">
+         <div class="container">
+         <ul>
+         <li><a href="media.html">نظرة عامة</a></li>
+         <li><a href="documentaries.html">البرامج الوثائقية</a></li>
+         <li><a href="videos.html">الفيديوهات</a></li>
+         <li><a href="podcast.html">بودكاست بصائر</a></li>
+         <li><a href="campaigns.html">الحملات العالمية</a></li>
+         <li><a href="news.html">البيانات والأخبار</a></li>
+         <li><a href="events.html" aria-current="page">الفعاليات والمؤتمرات</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-photo is-cream" id="upcoming">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>فعاليات <span class="bsr-u">قادمة<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ul class="bsr-pcs n3">
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-pc-img"><img src="assets/img/pages/globe.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-building-columns" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">قريبًا</span>
+         <h3>المؤتمر العالمي الأول لمواجهة الإلحاد المعاصر</h3>
+         <p>المملكة المتحدة. يُعلن الموعد والبرنامج وطريقة التسجيل لاحقًا.</p>
+         </div>
+         </li>
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <div class="bsr-pc-img"><img src="assets/img/pages/scholar.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-pen-ruler" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">قريبًا</span>
+         <h3>ورشة صناعة باحث متخصص في نقد الإلحاد</h3>
+         <p>عبر الإنترنت. ورشة عملية لطلاب الدراسات العليا والباحثين.</p>
+         </div>
+         </li>
+         <li class="bsr-pc bsr-tilt wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <div class="bsr-pc-img"><img src="assets/img/pages/phone.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-screen-users" aria-hidden="true"></i></span></div>
+         <div class="bsr-pc-tx">
+         <span class="bsr-tag">قريبًا</span>
+         <h3>ندوة شهرية: قراءة في تيارات الإلحاد الرقمي</h3>
+         <p>عبر الإنترنت. لقاء دوري يناقش جديد الخطاب الرقمي.</p>
+         </div>
+         </li>
+         </ul>
+
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <h2 id="upcoming">فعاليات قادمة</h2>
-                     <ul class="bsr-cards">
-                     <li class="bsr-card">
-                     <i class="fa-light fa-building-columns" aria-hidden="true"></i>
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>المؤتمر العالمي الأول لمواجهة الإلحاد المعاصر</h3>
-                     <p>المملكة المتحدة. يُعلن الموعد والبرنامج وطريقة التسجيل لاحقًا.</p>
-                     </li>
-                     <li class="bsr-card">
-                     <i class="fa-light fa-pen-ruler" aria-hidden="true"></i>
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>ورشة صناعة باحث متخصص في نقد الإلحاد</h3>
-                     <p>عبر الإنترنت. ورشة عملية لطلاب الدراسات العليا والباحثين.</p>
-                     </li>
-                     <li class="bsr-card">
-                     <i class="fa-light fa-screen-users" aria-hidden="true"></i>
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>ندوة شهرية: قراءة في تيارات الإلحاد الرقمي</h3>
-                     <p>عبر الإنترنت. لقاء دوري يناقش جديد الخطاب الرقمي.</p>
-                     </li>
-                     </ul>
-                     <h2 id="past">فعاليات سابقة</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">الفعالية</th><th scope="col">التاريخ</th><th scope="col">المكان</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">ندوة عن الإلحاد مع الدكتور هيثم طلعت</th><td>8 ديسمبر 2025</td><td>ماليزيا</td></tr>
-                     <tr><th scope="row">افتتاح هيئة بصائر العالمية</th><td>12 أغسطس 2024</td><td>مصر</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <div class="bsr-soon">
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>صور وتسجيلات</h3>
-                     <p>نضيف ملخص كل فعالية وصورها وتسجيلها عند توفرها.</p>
-                     </div>
-                     <h2>أنواع فعالياتنا</h2>
-                     <ul>
-                     <li>مؤتمرات دولية سنوية حول الإلحاد المعاصر.</li>
-                     <li>ندوات علمية متخصصة.</li>
-                     <li>ورش عمل تدريبية.</li>
-                     <li>لقاءات حوارية مغلقة للمتخصصين.</li>
-                     </ul>
-                     <h2>استضف فعالية</h2>
-                     <p>هل تمثل جامعة أو مركزًا أو مسجدًا وترغب في استضافة ندوة؟ راسلنا من <a href="contact.html">صفحة التواصل</a>، واذكر المدينة والجمهور المتوقع والموعد المقترح.</p>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم الإعلام">
-                     <h2>الإعلام</h2>
-                     <ul>
-                     <li><a href="media.html">نظرة عامة</a></li>
-                     <li><a href="documentaries.html">البرامج الوثائقية</a></li>
-                     <li><a href="videos.html">الفيديوهات</a></li>
-                     <li><a href="podcast.html">بودكاست بصائر</a></li>
-                     <li><a href="campaigns.html">الحملات العالمية</a></li>
-                     <li><a href="news.html">البيانات والأخبار</a></li>
-                     <li><a href="events.html" aria-current="page">الفعاليات والمؤتمرات</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-s is-rows " id="past">
+         <div class="container">
+         <header class="bsr-sh">
+         <h2 data-split>فعاليات سابقة</h2>
+         </header>
+         <ul class="bsr-rw">
+         <li class="wow fadeIn" data-wow-duration=".9s" data-wow-delay="0.05s">
+         <span class="bsr-rw-n is-date">8 ديسمبر 2025</span>
+         <div class="tp-img-reveal tp-img-reveal-item" data-img="assets/img/event/event-thumb-1.jpg" data-fx="1">
+         <h3>ندوة عن الإلحاد مع الدكتور هيثم طلعت</h3>
+         <p>ماليزيا</p>
+         </div>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </li>
+         <li class="wow fadeIn" data-wow-duration=".9s" data-wow-delay="0.13s">
+         <span class="bsr-rw-n is-date">12 أغسطس 2024</span>
+         <div class="tp-img-reveal tp-img-reveal-item" data-img="assets/img/event/event-thumb-2.jpg" data-fx="1">
+         <h3>افتتاح هيئة بصائر العالمية</h3>
+         <p>مصر</p>
+         </div>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </li>
+         </ul>
+         <div class="bsr-tail bsr-content wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-soon">
+         <span class="bsr-tag">قريبًا</span>
+         <h3>صور وتسجيلات</h3>
+         <p>نضيف ملخص كل فعالية وصورها وتسجيلها عند توفرها.</p>
+         </div>
+         </div>
+         </div>
+         </section>
+
+         <section class="bsr-s is-checks is-dark">
+         <div class="container">
+         <div class="bsr-ck">
+         <div class="bsr-ck-h">
+         <h2 data-split>أنواع فعالياتنا</h2>
+
+         <span class="bsr-ck-star" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         </div>
+         <ul class="bsr-ck-l">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <i class="fa-solid fa-check" aria-hidden="true"></i>
+         <span>مؤتمرات دولية سنوية حول الإلحاد المعاصر.</span>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.18s">
+         <i class="fa-solid fa-check" aria-hidden="true"></i>
+         <span>ندوات علمية متخصصة.</span>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.26s">
+         <i class="fa-solid fa-check" aria-hidden="true"></i>
+         <span>ورش عمل تدريبية.</span>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <i class="fa-solid fa-check" aria-hidden="true"></i>
+         <span>لقاءات حوارية مغلقة للمتخصصين.</span>
+         </li>
+         </ul>
          </div>
 
-         <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         </div>
          </section>
+
+         <section class="bsr-s is-cta ">
+         <div class="container">
+         <div class="bsr-box">
+         <div class="bsr-box-tx wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2 data-split>استضف فعالية</h2>
+         <p>هل تمثل جامعة أو مركزًا أو مسجدًا وترغب في استضافة ندوة؟ راسلنا من <a href="contact.html">صفحة التواصل</a>، واذكر المدينة والجمهور المتوقع والموعد المقترح.</p>
+         <a class="bsr-btn is-light" href="contact.html">راسلنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         <div class="bsr-box-img wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s"><div data-drift="24"><img src="assets/img/pages/workshop.webp" alt="" loading="lazy"></div></div>
+         </div>
+         </div>
+         </section>
+
+         <section class="bsr-band">
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
+         </section>
+
+         <a class="bsr-next-p" href="media.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/broadcast.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>نظرة عامة</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -580,12 +649,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

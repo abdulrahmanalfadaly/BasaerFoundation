@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,112 +378,203 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="observatory.html">المرصد</a></li>
-               <li aria-current="page">مؤشرات الإلحاد</li>
-               </ol>
-               <h1>مؤشرات الإلحاد: قياس ما لا يُرى بالعين</h1>
-               <p class="bsr-hero-lead">ما لا يُقاس لا يمكن تطوير علاجه. هذه هي المؤشرات التي يعمل المرصد عليها، وكيف نحسبها، وما حدودها.</p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/telescope.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="observatory.html">المرصد</a></li>
+         <li aria-current="page">مؤشرات الإلحاد</li>
+         </ol>
+         <h1 data-split>مؤشرات الإلحاد<span class="bsr-hero-sub">قياس ما لا يُرى بالعين</span></h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">ما لا يُقاس لا يمكن تطوير علاجه. هذه هي المؤشرات التي يعمل المرصد عليها، وكيف نحسبها، وما حدودها.</p>
+         </div>
          </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم المرصد">
+         <div class="container">
+         <ul>
+         <li><a href="observatory.html">مرصد بصائر العالمي</a></li>
+         <li><a href="indicators.html" aria-current="page">مؤشرات الإلحاد</a></li>
+         <li><a href="annual-reports.html">التقارير السنوية</a></li>
+         <li><a href="analyses.html">التحليلات الدورية</a></li>
+         </ul>
+         </div>
+         </nav>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <div class="bsr-soon">
-                     <span class="bsr-tag">قريبًا</span>
-                     <h3>القيم المنشورة</h3>
-                     <p>المؤشرات أدناه تعريف لمنهج القياس. ننشر قيمها هنا بعد اكتمال أول دورة رصد ومراجعتها.</p>
-                     </div>
-                     <h2>المؤشرات</h2>
-                     <div class="bsr-table" tabindex="0">
-                     <table>
-                     <thead>
-                     <tr><th scope="col">المؤشر</th><th scope="col">ماذا يقيس؟</th><th scope="col">مصدر البيانات</th></tr>
-                     </thead>
-                     <tbody>
-                     <tr><th scope="row">حجم المحتوى</th><td>نسبة المحتوى الإلحادي مقارنة بالمحتوى الدعوي في عينة محددة</td><td>رصد المنصات الرقمية</td></tr>
-                     <tr><th scope="row">التفاعل</th><td>معدل التعليق والمشاركة على مقاطع الشبهات</td><td>البيانات العلنية للمنصات</td></tr>
-                     <tr><th scope="row">انتشار المفاهيم</th><td>تكرار مفاهيم مثل إنكار السنة أو إعادة تفسير النصوص</td><td>تحليل المحتوى النوعي</td></tr>
-                     <tr><th scope="row">الهوية المعلنة</th><td>تغير وصف الشباب لتدينهم</td><td>الاستطلاعات المنشورة والاستبيانات الميدانية</td></tr>
-                     <tr><th scope="row">المنصات النشطة</th><td>عدد القنوات والحسابات النشطة وأثرها</td><td>قائمة رصد محدثة</td></tr>
-                     </tbody>
-                     </table>
-                     </div>
-                     <h2>لماذا نحتاج إليها؟</h2>
-                     <ul>
-                     <li>تحديد الفئات العمرية الأكثر تأثرًا.</li>
-                     <li>قياس فعالية البرامج المضادة.</li>
-                     <li>رصد المناطق الجغرافية الأكثر عرضة.</li>
-                     <li>توجيه الموارد بدقة.</li>
-                     </ul>
-                     <h2 id="method">منهجية العمل</h2>
-                     <ol class="bsr-steps">
-                     <li>
-                     <h3>الرصد</h3>
-                     <p>جمع البيانات العلنية من المنصات وفق قائمة وكلمات مفتاحية محددة سلفًا.</p>
-                     </li>
-                     <li>
-                     <h3>التصنيف</h3>
-                     <p>توزيع المحتوى على الفروع الأربعة وفق دليل تصنيف مكتوب.</p>
-                     </li>
-                     <li>
-                     <h3>التحليل</h3>
-                     <p>الجمع بين التحليل الكمي وقراءة المحتوى النوعية والمقابلات.</p>
-                     </li>
-                     <li>
-                     <h3>المقارنة</h3>
-                     <p>وضع النتائج بجانب الاستطلاعات الدولية المنشورة.</p>
-                     </li>
-                     <li>
-                     <h3>النشر</h3>
-                     <p>إصدار النتائج مع بيان العينة والمدة وهامش الخطأ.</p>
-                     </li>
-                     </ol>
-                     <h2>ما الذي لا تقوله المؤشرات؟</h2>
-                     <ul>
-                     <li>عدد المتابعين لا يساوي عدد المقتنعين، فكثيرون يتابعون للرد أو للفضول.</li>
-                     <li>نتائج منصة واحدة لا تمثل المجتمع كله.</li>
-                     <li>الارتباط بين أمرين لا يعني أن أحدهما سبب الآخر.</li>
-                     </ul>
-                     <h2>الخصوصية في الرصد</h2>
-                     <p>يعتمد المرصد على المحتوى العلني فقط. لا نجمع بيانات أفراد، ولا ننشر أسماء أصحاب الحسابات الشخصية، فالغرض فهم الظاهرة لا ملاحقة الناس.</p>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم المرصد">
-                     <h2>المرصد</h2>
-                     <ul>
-                     <li><a href="observatory.html">مرصد بصائر العالمي</a></li>
-                     <li><a href="indicators.html" aria-current="page">مؤشرات الإلحاد</a></li>
-                     <li><a href="annual-reports.html">التقارير السنوية</a></li>
-                     <li><a href="analyses.html">التحليلات الدورية</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-s is-soon">
+         <div class="bsr-mq" aria-hidden="true"><div><span>القيم المنشورة</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>القيم المنشورة</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>القيم المنشورة</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>القيم المنشورة</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>القيم المنشورة</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span>القيم المنشورة</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg><span class="g">قريبًا</span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></div></div>
+         <div class="container">
+         <div class="bsr-sn wow zoomIn" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-sn-b"><i></i>قريبًا</span>
+         <h3>القيم المنشورة</h3>
+         <p>المؤشرات أدناه تعريف لمنهج القياس. ننشر قيمها هنا بعد اكتمال أول دورة رصد ومراجعتها.</p>
          </div>
 
-         <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         </div>
          </section>
+
+         <section class="bsr-s is-gauges is-dark">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>المؤشرات</h2>
+         </header>
+         <ul class="bsr-gg" data-io>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <svg viewBox="0 0 120 66" aria-hidden="true"><path class="t" d="M8 60a52 52 0 0 1 104 0"/><path class="f" d="M8 60a52 52 0 0 1 104 0" pathLength="1"/><path class="n" d="M60 60 60 22"/><circle cx="60" cy="60" r="5"/></svg>
+         <h3>حجم المحتوى</h3>
+         <p>نسبة المحتوى الإلحادي مقارنة بالمحتوى الدعوي في عينة محددة</p>
+         <small>رصد المنصات الرقمية</small>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <svg viewBox="0 0 120 66" aria-hidden="true"><path class="t" d="M8 60a52 52 0 0 1 104 0"/><path class="f" d="M8 60a52 52 0 0 1 104 0" pathLength="1"/><path class="n" d="M60 60 60 22"/><circle cx="60" cy="60" r="5"/></svg>
+         <h3>التفاعل</h3>
+         <p>معدل التعليق والمشاركة على مقاطع الشبهات</p>
+         <small>البيانات العلنية للمنصات</small>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">
+         <svg viewBox="0 0 120 66" aria-hidden="true"><path class="t" d="M8 60a52 52 0 0 1 104 0"/><path class="f" d="M8 60a52 52 0 0 1 104 0" pathLength="1"/><path class="n" d="M60 60 60 22"/><circle cx="60" cy="60" r="5"/></svg>
+         <h3>انتشار المفاهيم</h3>
+         <p>تكرار مفاهيم مثل إنكار السنة أو إعادة تفسير النصوص</p>
+         <small>تحليل المحتوى النوعي</small>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <svg viewBox="0 0 120 66" aria-hidden="true"><path class="t" d="M8 60a52 52 0 0 1 104 0"/><path class="f" d="M8 60a52 52 0 0 1 104 0" pathLength="1"/><path class="n" d="M60 60 60 22"/><circle cx="60" cy="60" r="5"/></svg>
+         <h3>الهوية المعلنة</h3>
+         <p>تغير وصف الشباب لتدينهم</p>
+         <small>الاستطلاعات المنشورة والاستبيانات الميدانية</small>
+         </li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <svg viewBox="0 0 120 66" aria-hidden="true"><path class="t" d="M8 60a52 52 0 0 1 104 0"/><path class="f" d="M8 60a52 52 0 0 1 104 0" pathLength="1"/><path class="n" d="M60 60 60 22"/><circle cx="60" cy="60" r="5"/></svg>
+         <h3>المنصات النشطة</h3>
+         <p>عدد القنوات والحسابات النشطة وأثرها</p>
+         <small>قائمة رصد محدثة</small>
+         </li>
+         </ul>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-split is-cream">
+         <div class="container">
+         <div class="bsr-two">
+         <div class="bsr-fig f-gold wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <div class="bsr-fig-1"><div data-drift="34"><img src="assets/img/pages/data.webp" alt="" loading="lazy"></div></div>
+         <span class="bsr-fig-star" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         </div>
+         <div class="bsr-two-tx bsr-content">
+         <h2 data-split>لماذا نحتاج إليها؟</h2>
+         <div class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <ul class="bsr-ticks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">تحديد الفئات العمرية الأكثر تأثرًا.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.18s">قياس فعالية البرامج المضادة.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.26s">رصد المناطق الجغرافية الأكثر عرضة.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.34s">توجيه الموارد بدقة.</li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         </div>
+         </section>
+
+         <section class="bsr-s is-timeline " id="method">
+         <div class="container">
+         <header class="bsr-sh is-center">
+         <h2 data-split>منهجية <span class="bsr-u">العمل<svg class="bsr-u-line" viewBox="0 0 200 14" preserveAspectRatio="none" aria-hidden="true"><path d="M3 10C46 3 112 1 197 6M40 12c34-4 78-5 112-3"/></svg></span></h2>
+         </header>
+         <ol class="bsr-tl" data-progress>
+         <li>
+         <div class="bsr-tl-img wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s"><img src="assets/img/pages/telescope.webp" alt="" loading="lazy"></div>
+         <span class="bsr-tl-dot" aria-hidden="true">١</span>
+         <div class="bsr-tl-tx wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <h3>الرصد</h3>
+         <p>جمع البيانات العلنية من المنصات وفق قائمة وكلمات مفتاحية محددة سلفًا.</p>
+         </div>
+         </li>
+         <li>
+         <div class="bsr-tl-img wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.10s"><img src="assets/img/pages/arrows.webp" alt="" loading="lazy"></div>
+         <span class="bsr-tl-dot" aria-hidden="true">٢</span>
+         <div class="bsr-tl-tx wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <h3>التصنيف</h3>
+         <p>توزيع المحتوى على الفروع الأربعة وفق دليل تصنيف مكتوب.</p>
+         </div>
+         </li>
+         <li>
+         <div class="bsr-tl-img wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s"><img src="assets/img/pages/data.webp" alt="" loading="lazy"></div>
+         <span class="bsr-tl-dot" aria-hidden="true">٣</span>
+         <div class="bsr-tl-tx wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <h3>التحليل</h3>
+         <p>الجمع بين التحليل الكمي وقراءة المحتوى النوعية والمقابلات.</p>
+         </div>
+         </li>
+         <li>
+         <div class="bsr-tl-img wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.10s"><img src="assets/img/pages/globe.webp" alt="" loading="lazy"></div>
+         <span class="bsr-tl-dot" aria-hidden="true">٤</span>
+         <div class="bsr-tl-tx wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <h3>المقارنة</h3>
+         <p>وضع النتائج بجانب الاستطلاعات الدولية المنشورة.</p>
+         </div>
+         </li>
+         <li>
+         <div class="bsr-tl-img wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s"><img src="assets/img/pages/broadcast.webp" alt="" loading="lazy"></div>
+         <span class="bsr-tl-dot" aria-hidden="true">٥</span>
+         <div class="bsr-tl-tx wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <h3>النشر</h3>
+         <p>إصدار النتائج مع بيان العينة والمدة وهامش الخطأ.</p>
+         </div>
+         </li>
+         </ol>
+
+         </div>
+         </section>
+
+         <section class="bsr-s is-twin is-cream">
+         <div class="container">
+         <div class="bsr-tw">
+         <div class="bsr-tw-i bsr-content wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <span class="bsr-tw-ic"><i class="fa-light fa-circle-exclamation" aria-hidden="true"></i></span>
+         <h2>ما الذي لا تقوله المؤشرات؟</h2>
+         <ul class="bsr-ticks">
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.10s">عدد المتابعين لا يساوي عدد المقتنعين، فكثيرون يتابعون للرد أو للفضول.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.18s">نتائج منصة واحدة لا تمثل المجتمع كله.</li>
+         <li class="wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.26s">الارتباط بين أمرين لا يعني أن أحدهما سبب الآخر.</li>
+         </ul>
+         </div>
+         <div class="bsr-tw-i bsr-content wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s">
+         <span class="bsr-tw-ic"><i class="fa-light fa-lock" aria-hidden="true"></i></span>
+         <h2>الخصوصية في الرصد</h2>
+         <p>يعتمد المرصد على المحتوى العلني فقط. لا نجمع بيانات أفراد، ولا ننشر أسماء أصحاب الحسابات الشخصية، فالغرض فهم الظاهرة لا ملاحقة الناس.</p>
+         </div>
+         </div>
+         </div>
+         </section>
+
+         <section class="bsr-band">
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
+         </section>
+
+         <a class="bsr-next-p" href="annual-reports.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/data.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>التقارير السنوية</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -588,12 +681,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

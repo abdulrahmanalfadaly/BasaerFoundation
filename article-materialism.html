@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,83 +378,186 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="articles.html">المعرفة</a></li>
-               <li aria-current="page">هل تكفي المادة لتفسير الإنسان؟</li>
-               </ol>
-               <h1>هل تكفي المادة لتفسير الإنسان؟</h1>
-               <p class="bsr-hero-lead">يقول المادي إنك ذرات تتحرك وفق قوانين عمياء، ولا شيء غير ذلك. فلنأخذ هذه الفكرة بجدية، ولننظر إلى أين تصل.</p>
-               <p class="bsr-hero-meta"><span><i class="fa-light fa-tag" aria-hidden="true"></i>نقد المادية</span><span><i class="fa-light fa-clock" aria-hidden="true"></i>قراءة 2 دقائق</span></p>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/mind.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="articles.html">المعرفة</a></li>
+         <li aria-current="page">هل تكفي المادة لتفسير الإنسان؟</li>
+         </ol>
+         <h1 data-split>هل تكفي المادة لتفسير الإنسان؟</h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">يقول المادي إنك ذرات تتحرك وفق قوانين عمياء، ولا شيء غير ذلك. فلنأخذ هذه الفكرة بجدية، ولننظر إلى أين تصل.</p>
+         <p class="bsr-hero-meta"><span><i class="fa-light fa-tag" aria-hidden="true"></i>نقد المادية</span><span><i class="fa-light fa-clock" aria-hidden="true"></i>قراءة 2 دقائق</span></p>
+         </div>
+         </section>
+         <div class="bsr-readbar" aria-hidden="true"><i></i></div>
+         <div class="bsr-main">
+         <div class="container">
+         <div class="bsr-layout">
+         <article class="bsr-content is-article-body">
+         <p>المادية ليست نتيجة تجربة، بل موقف فلسفي يفسر كل شيء بالمادة وحركتها. ولاختبار أي تفسير نسأل: هل يستوعب ما نعرفه يقينًا؟ وأول ما نعرفه يقينًا هو أنفسنا.</p>
+         <h2 id="s1" data-split>السؤال الأول: من أين جاء الوعي؟</h2>
+         <p>يستطيع العلم أن يصف ما يحدث في دماغك حين تشم رائحة القهوة: إشارات كهربائية وكيميائية في مواضع معروفة. لكن الرائحة كما <strong>تشعر بها أنت</strong> ليست موجودة في الوصف. يمكن لطبيب أن يعرف كل شيء عن دماغك دون أن يعرف كيف يبدو الألم من داخلك.</p>
+         <p>يسمي الفلاسفة هذه المسألة «المشكلة الصعبة للوعي»، وهي مشكلة معترف بها عند فلاسفة غير متدينين أيضًا. وجود ارتباط بين الدماغ والوعي لا يعني أنهما شيء واحد، كما أن ارتباط الصوت بالمذياع لا يعني أن المذيع يسكن فيه.</p>
+         <blockquote data-words class="bsr-ayah">
+         <p>﴿ وَيَسۡـَٔلُونَكَ عَنِ ٱلرُّوحِۖ قُلِ ٱلرُّوحُ مِنۡ أَمۡرِ رَبِّي وَمَآ أُوتِيتُم مِّنَ ٱلۡعِلۡمِ إِلَّا قَلِيلࣰا ﴾</p>
+         <footer>سورة الإسراء، الآية ٨٥</footer>
+         </blockquote>
+         <h2 id="s2" data-split>السؤال الثاني: لماذا نثق بعقولنا؟</h2>
+         <p>إن كانت أفكارنا نتيجة تفاعلات كيميائية غايتها البقاء لا معرفة الحقيقة، فما الذي يضمن أن ما نصل إليه صحيح؟ قد ينفع الاعتقادُ الخاطئ في البقاء، كمن يهرب من كل حفيف ظنًا أنه أسد.</p>
+         <p>وهذه المشكلة تصيب المادية نفسها. فإذا كانت الأفكار مجرد نواتج كيميائية، فالإيمان بالمادية ناتج كيميائي أيضًا، ولا فضل له على نقيضه. أما المؤمن فيثق بالعقل لأنه يرى أنه خُلق ليعرف.</p>
+         <h2 id="s3" data-split>السؤال الثالث: لماذا يجب أن أكون صالحًا؟</h2>
+         <p>لا نقول إن الملحد لا يكون خلوقًا. فقد يكون صادقًا أمينًا، وقد يقصر المتدين. السؤال ليس عن السلوك بل عن <strong>الأساس</strong>.</p>
+         <p>إن كان الإنسان مادة، فمن أين تأتي كلمة «يجب»؟ يذكر العلم ما هو كائن، ولا يذكر ما ينبغي أن يكون. وإذا قيل إن الأخلاق تطورت لأنها نافعة للجماعة، فذلك يفسر كيف نشأ الشعور، ولا يفسر لماذا يلزمني إذا تعارض مع مصلحتي ولم يرني أحد.</p>
+         <p>ومع ذلك يعلم كل إنسان سوي أن تعذيب طفل لمجرد التسلية خطأ، ولو أجمع الناس على إباحته. هذا العلم الراسخ أليق بعالم له رب حكيم منه بعالم لا غاية له.</p>
+         <figure class="bsr-inpic wow zoomIn" data-wow-duration=".9s" data-wow-delay="0.10s"><div data-drift="30"><img src="assets/img/pages/arrows.webp" alt="" loading="lazy"></div></figure>
+         <h2 id="s4" data-split>ماذا يعني هذا كله؟</h2>
+         <p>لا ندعي أن هذه الأسئلة الثلاثة تغلق النقاش. لكنها تبين أن المادية ليست الموقف «الطبيعي» الذي لا يحتاج إلى دليل، كما يُقدَّم في المقاطع القصيرة. هي مذهب له مقدماته وثغراته، ومن حقك أن تطالبه بالجواب كما يطالبك.</p>
+         <blockquote data-words class="bsr-ayah">
+         <p>﴿ وَفِي ٱلۡأَرۡضِ ءَايَٰتࣱ لِّلۡمُوقِنِينَ ﴿٢٠﴾ وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴿٢١﴾ ﴾</p>
+         <footer>سورة الذاريات، الآيتان ٢٠–٢١</footer>
+         </blockquote>
+         <section class="bsr-sources">
+         <h2>للاستزادة</h2>
+         <ul>
+         <li>عبد الوهاب المسيري، «الفلسفة المادية وتفكيك الإنسان»، دار الفكر.</li>
+         <li>David Chalmers, "Facing Up to the Problem of Consciousness", 1995.</li>
+         <li>Thomas Nagel, <em lang="en" dir="ltr">Mind and Cosmos</em>, 2012. (فيلسوف ملحد ينتقد المادية)</li>
+         <li>C. S. Lewis, <em lang="en" dir="ltr">The Abolition of Man</em>, 1943.</li>
+         </ul>
+         </section>
+         </article>
+         <aside class="bsr-aside">
+         <nav class="bsr-toc" aria-label="محتويات الصفحة">
+         <h2>في هذه الصفحة</h2>
+         <ol>
+         <li><a href="#s1">السؤال الأول: من أين جاء الوعي؟</a></li>
+         <li><a href="#s2">السؤال الثاني: لماذا نثق بعقولنا؟</a></li>
+         <li><a href="#s3">السؤال الثالث: لماذا يجب أن أكون صالحًا؟</a></li>
+         <li><a href="#s4">ماذا يعني هذا كله؟</a></li>
+         </ol>
+         </nav>
+         <div class="bsr-sidenav">
+         <h2>عندك سؤال؟</h2>
+         <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
+         <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
+         </div>
+         </aside>
+         </div>
+         </div>
+         </div>
+         <section class="bsr-s is-slider is-cream">
+         <div class="container">
+         <div class="bsr-slider">
+         <div class="bsr-sh is-row">
+         <h2 data-split>اقرأ أيضًا</h2>
+         <div class="bsr-nav"><button type="button" class="bsr-prev" aria-label="السابق"><i class="fa-regular fa-arrow-right" aria-hidden="true"></i></button><button type="button" class="bsr-next" aria-label="التالي"><i class="fa-regular fa-arrow-left" aria-hidden="true"></i></button></div>
+         </div>
+         <div class="swiper">
+         <div class="swiper-wrapper">
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="العلم والإيمان">
+         <div class="bsr-ar-img"><img src="assets/img/pages/telescope.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-atom-simple" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">العلم والإيمان</span>
+         <h3><a href="article-science-faith.html">هل يتعارض العلم مع الإيمان؟</a></h3>
+         <p>الفرق بين العلم التجريبي والعلموية، وما الذي يجيب عنه المختبر وما لا يجيب عنه، ولماذا لا يغني تفسير الآلية عن السؤال عن الخالق.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="أدلة الإيمان">
+         <div class="bsr-ar-img"><img src="assets/img/pages/horizon.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-heart-crack" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">أدلة الإيمان</span>
+         <h3><a href="article-evil.html">إذا كان الله رحيمًا، فلماذا يوجد الشر؟</a></h3>
+         <p>مناقشة مشكلة الشر على مستويين: هل ينفي وجود الألم وجود الله منطقيًا؟ وكيف نتعامل مع الألم حين يكون ألمنا نحن؟</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="أدلة الإيمان">
+         <div class="bsr-ar-img"><img src="assets/img/pages/lighthouse.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-infinity" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">أدلة الإيمان</span>
+         <h3><a href="article-who-created-god.html">من خلق الخالق؟ حين يحمل السؤال خطأه في داخله</a></h3>
+         <p>لماذا لا يصح سؤال «من خلق الله؟»، وما الذي يقوله دليل السببية فعلًا، ولماذا لا يحل التسلسل بلا بداية المشكلة.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="حجية السنة">
+         <div class="bsr-ar-img"><img src="assets/img/pages/gate.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-scroll" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">حجية السنة</span>
+         <h3><a href="article-sunnah-authority.html">لماذا نحتاج إلى السنة والقرآن بين أيدينا؟</a></h3>
+         <p>حجية السنة من القرآن نفسه، ومن واقع العبادات، ومناقشة الاستدلال بآية «تبيانًا لكل شيء» وغيرها من حجج الاكتفاء بالقرآن.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="حجية السنة">
+         <div class="bsr-ar-img"><img src="assets/img/pages/desk.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-feather-pointed" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">حجية السنة</span>
+         <h3><a href="article-sunnah-history.html">كيف وصلت إلينا السنة؟ قصة التدوين والإسناد</a></h3>
+         <p>مراحل حفظ السنة من الكتابة في العهد النبوي إلى الجمع الرسمي ثم المصنفات، وكيف يعمل نقد السند والمتن، والرد على دعوى التدوين بعد مئتي سنة.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         <div class="swiper-slide">
+         <ul class="bsr-arts is-one">
+         <li class="bsr-ar bsr-tilt" data-cat="القراءات المعاصرة">
+         <div class="bsr-ar-img"><img src="assets/img/pages/mushaf.webp" alt="" loading="lazy"><span class="bsr-pc-ic"><i class="fa-light fa-book-quran" aria-hidden="true"></i></span></div>
+         <div class="bsr-ar-tx">
+         <span class="bsr-tag">القراءات المعاصرة</span>
+         <h3><a href="article-kitab-quran.html">هل «الكتاب» غير «القرآن»؟</a></h3>
+         <p>مناقشة القول بأن القرآن قسم من الكتاب وليس اسمًا آخر له، بتتبع اللفظين في الآيات، وبيان أثر الفكرة في الأحكام.</p>
+         <span class="bsr-more" aria-hidden="true">اقرأ المقال<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></span>
+         </div>
+         </li>
+         </ul>
+         </div>
+         </div>
+         </div>
+         <div class="bsr-dots"></div>
+         </div>
+         </div>
          </section>
 
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <p>المادية ليست نتيجة تجربة، بل موقف فلسفي يفسر كل شيء بالمادة وحركتها. ولاختبار أي تفسير نسأل: هل يستوعب ما نعرفه يقينًا؟ وأول ما نعرفه يقينًا هو أنفسنا.</p>
-                     <h2>السؤال الأول: من أين جاء الوعي؟</h2>
-                     <p>يستطيع العلم أن يصف ما يحدث في دماغك حين تشم رائحة القهوة: إشارات كهربائية وكيميائية في مواضع معروفة. لكن الرائحة كما <strong>تشعر بها أنت</strong> ليست موجودة في الوصف. يمكن لطبيب أن يعرف كل شيء عن دماغك دون أن يعرف كيف يبدو الألم من داخلك.</p>
-                     <p>يسمي الفلاسفة هذه المسألة «المشكلة الصعبة للوعي»، وهي مشكلة معترف بها عند فلاسفة غير متدينين أيضًا. وجود ارتباط بين الدماغ والوعي لا يعني أنهما شيء واحد، كما أن ارتباط الصوت بالمذياع لا يعني أن المذيع يسكن فيه.</p>
-                     <blockquote class="bsr-ayah">
-                     <p>﴿ وَيَسۡـَٔلُونَكَ عَنِ ٱلرُّوحِۖ قُلِ ٱلرُّوحُ مِنۡ أَمۡرِ رَبِّي وَمَآ أُوتِيتُم مِّنَ ٱلۡعِلۡمِ إِلَّا قَلِيلࣰا ﴾</p>
-                     <footer>سورة الإسراء، الآية ٨٥</footer>
-                     </blockquote>
-                     <h2>السؤال الثاني: لماذا نثق بعقولنا؟</h2>
-                     <p>إن كانت أفكارنا نتيجة تفاعلات كيميائية غايتها البقاء لا معرفة الحقيقة، فما الذي يضمن أن ما نصل إليه صحيح؟ قد ينفع الاعتقادُ الخاطئ في البقاء، كمن يهرب من كل حفيف ظنًا أنه أسد.</p>
-                     <p>وهذه المشكلة تصيب المادية نفسها. فإذا كانت الأفكار مجرد نواتج كيميائية، فالإيمان بالمادية ناتج كيميائي أيضًا، ولا فضل له على نقيضه. أما المؤمن فيثق بالعقل لأنه يرى أنه خُلق ليعرف.</p>
-                     <h2>السؤال الثالث: لماذا يجب أن أكون صالحًا؟</h2>
-                     <p>لا نقول إن الملحد لا يكون خلوقًا. فقد يكون صادقًا أمينًا، وقد يقصر المتدين. السؤال ليس عن السلوك بل عن <strong>الأساس</strong>.</p>
-                     <p>إن كان الإنسان مادة، فمن أين تأتي كلمة «يجب»؟ يذكر العلم ما هو كائن، ولا يذكر ما ينبغي أن يكون. وإذا قيل إن الأخلاق تطورت لأنها نافعة للجماعة، فذلك يفسر كيف نشأ الشعور، ولا يفسر لماذا يلزمني إذا تعارض مع مصلحتي ولم يرني أحد.</p>
-                     <p>ومع ذلك يعلم كل إنسان سوي أن تعذيب طفل لمجرد التسلية خطأ، ولو أجمع الناس على إباحته. هذا العلم الراسخ أليق بعالم له رب حكيم منه بعالم لا غاية له.</p>
-                     <h2>ماذا يعني هذا كله؟</h2>
-                     <p>لا ندعي أن هذه الأسئلة الثلاثة تغلق النقاش. لكنها تبين أن المادية ليست الموقف «الطبيعي» الذي لا يحتاج إلى دليل، كما يُقدَّم في المقاطع القصيرة. هي مذهب له مقدماته وثغراته، ومن حقك أن تطالبه بالجواب كما يطالبك.</p>
-                     <blockquote class="bsr-ayah">
-                     <p>﴿ وَفِي ٱلۡأَرۡضِ ءَايَٰتࣱ لِّلۡمُوقِنِينَ ﴿٢٠﴾ وَفِيٓ أَنفُسِكُمۡۚ أَفَلَا تُبۡصِرُونَ ﴿٢١﴾ ﴾</p>
-                     <footer>سورة الذاريات، الآيتان ٢٠–٢١</footer>
-                     </blockquote>
-                     <section class="bsr-sources">
-                     <h2>للاستزادة</h2>
-                     <ul>
-                     <li>عبد الوهاب المسيري، «الفلسفة المادية وتفكيك الإنسان»، دار الفكر.</li>
-                     <li>David Chalmers, "Facing Up to the Problem of Consciousness", 1995.</li>
-                     <li>Thomas Nagel, <em lang="en" dir="ltr">Mind and Cosmos</em>, 2012. (فيلسوف ملحد ينتقد المادية)</li>
-                     <li>C. S. Lewis, <em lang="en" dir="ltr">The Abolition of Man</em>, 1943.</li>
-                     </ul>
-                     </section>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="مقالات ذات صلة">
-                     <h2>اقرأ أيضًا</h2>
-                     <ul>
-                     <li><a href="article-science-faith.html">هل يتعارض العلم مع الإيمان؟</a></li>
-                     <li><a href="article-evil.html">إذا كان الله رحيمًا، فلماذا يوجد الشر؟</a></li>
-                     <li><a href="article-who-created-god.html">من خلق الخالق؟ حين يحمل السؤال خطأه في داخله</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
-         </div>
-
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>عندك سؤال أو تريد المشاركة؟</h2>
-                     <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="contact.html">تواصل معنا</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>عندك سؤال أو تريد المشاركة؟</h2>
+         <p>راسل فريق بصائر، أو انضم إلى المتطوعين في البحث والترجمة والإعلام.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="contact.html">تواصل معنا<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
 
       </main>
@@ -560,12 +665,14 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
       <script src="assets/js/flatpickr.js"></script>      
       <script src="assets/js/ajax-form.js"></script>
       <script src="assets/js/main.js"></script>
+      <script src="assets/js/basaer.js"></script>
 
    </body>
 

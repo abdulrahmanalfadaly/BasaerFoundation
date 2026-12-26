@@ -32,6 +32,8 @@
       <link rel="stylesheet" href="assets/css/main.css">
       <link rel="stylesheet" href="rtl.css">
       <link rel="stylesheet" href="assets/css/basaer.css">
+      <link rel="stylesheet" href="assets/css/basaer-pages.css">
+      <script>document.documentElement.classList.add("bsr-js")</script>
    </head>
 
    <body class="bsr">
@@ -376,233 +378,242 @@
 
       <main>
 
-         <section class="bsr-hero">
-            <div class="container">
-               <ol class="bsr-crumbs">
-               <li><a href="index.html">الرئيسية</a></li>
-               <li><a href="articles.html">المعرفة</a></li>
-               <li aria-current="page">بنك الشبهات والردود</li>
-               </ol>
-               <h1>بنك الشبهات والردود</h1>
-               <p class="bsr-hero-lead">أجوبة قصيرة عن أسئلة متكررة. الجواب المختصر يفتح الباب ولا يغلق الموضوع، ولذلك تجد مع كثير منها رابطًا للتوسع.</p>
-            </div>
-         </section>
-
-         <div class="bsr-main">
-            <div class="container">
-               <div class="bsr-layout">
-                  <article class="bsr-content">
-                     <div class="bsr-tools" data-filter-tools>
-                     <input type="search" placeholder="ابحث بكلمة، مثل: السنة، الشر، التطور" aria-label="ابحث في الشبهات">
-                     <div class="bsr-filters">
-                     <button type="button" data-cat="" aria-pressed="true">الكل</button>
-                     <button type="button" data-cat="الله" aria-pressed="false">وجود الله</button>
-                     <button type="button" data-cat="العلم" aria-pressed="false">العلم</button>
-                     <button type="button" data-cat="الوحي" aria-pressed="false">القرآن والسنة</button>
-                     <button type="button" data-cat="القدر" aria-pressed="false">القدر والحكمة</button>
-                     <button type="button" data-cat="المجتمع" aria-pressed="false">الأخلاق والمجتمع</button>
-                     </div>
-                     </div>
-                     <p class="bsr-empty" data-filter-empty hidden>لا توجد نتيجة بهذه الكلمة. جرّب كلمة أخرى، أو <a href="ask.html">أرسل سؤالك</a>.</p>
-                     <div class="bsr-qa" data-filter-list>
-                     <details id="q-creator" data-cat="الله">
-                     <summary>إذا كان لكل شيء خالق، فمن خلق الله؟</summary>
-                     <div class="bsr-answer">
-                     <p>المقدمة غير صحيحة. فالقاعدة ليست أن لكل شيء خالقًا، بل أن كل ما له بداية فله سبب. والله لا بداية له، فالسؤال عمن خلقه سؤال عن بداية ما لا بداية له.</p>
-                     <p><a href="article-who-created-god.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-seen" data-cat="الله">
-                     <summary>لماذا لا نرى الله إن كان موجودًا؟</summary>
-                     <div class="bsr-answer">
-                     <p>عدم الرؤية لا يعني عدم الوجود. أنت لا ترى الجاذبية ولا الوعي ولا قوانين المنطق، وتعرفها بآثارها. والله ليس جسمًا من أجسام الكون حتى تبحث عنه أداة رصد، بل هو خالق الكون.</p>
-                     <p>ولو كان ظاهرًا للعين في الدنيا لبطل معنى الإيمان والاختبار، فالإيمان بالغيب أول ما وُصف به المتقون في القرآن.</p>
-                     </div>
-                     </details>
-                     <details id="q-chance" data-cat="الله">
-                     <summary>ألا تفسر الصدفة وجود الكون والحياة؟</summary>
-                     <div class="bsr-answer">
-                     <p>الصدفة ليست فاعلًا. هي وصف لحدث لا نعرف سببه أو لم يُقصد. فلا يصح أن نقول إن الصدفة «أوجدت» شيئًا.</p>
-                     <p>ثم إن الاحتمال يعمل داخل نظام موجود: لا بد من نرد وقوانين حتى نحسب احتمال الرقم. فمن أين جاء النظام نفسه؟</p>
-                     </div>
-                     </details>
-                     <details id="q-burden" data-cat="الله">
-                     <summary>المؤمن والملحد كلاهما لا يملك دليلًا، أليس كذلك؟</summary>
-                     <div class="bsr-answer">
-                     <p>من يقول «لا أعلم» لا يُطالب بدليل على جهله. أما من يقول «لا إله» فقد ادعى دعوى عن الوجود كله، وعليه الدليل كغيره. والمؤمن يقدم أدلته: حاجة الكون إلى موجد، ونظامه، وفطرة الإنسان، ودلائل النبوة. فالنقاش في قوة الأدلة لا في غيابها.</p>
-                     </div>
-                     </details>
-                     <details id="q-birth" data-cat="الله">
-                     <summary>لو وُلدت في بلد آخر لكنت على دين آخر، فما قيمة ديني؟</summary>
-                     <div class="bsr-answer">
-                     <p>مصدر الاعتقاد لا يحدد صحته. لو وُلدت في بلد آخر فقد لا تعلم أن الأرض كروية، ولا يؤثر هذا في شكل الأرض. والحجة نفسها تنطبق على الملحد الذي نشأ في بيئة ملحدة.</p>
-                     <p>الذي تدل عليه هذه الملاحظة أن على الإنسان أن يبحث ولا يكتفي بالتقليد. وفي الإسلام لا يُحاسب من لم تبلغه الرسالة كمن بلغته فردها.</p>
-                     </div>
-                     </details>
-                     <details id="q-science" data-cat="العلم">
-                     <summary>هل يتعارض الإسلام مع العلم؟</summary>
-                     <div class="bsr-answer">
-                     <p>العلم التجريبي لا يتعارض مع الإيمان لأنه يصف كيف تعمل الطبيعة، ولا يتناول من أوجدها ولماذا. الذي يتعارض مع الإيمان هو العلموية، وهي موقف فلسفي يقول إن المختبر هو طريق المعرفة الوحيد، وهذا القول نفسه لم يثبت في مختبر.</p>
-                     <p><a href="article-science-faith.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-bigbang" data-cat="العلم">
-                     <summary>ألم يثبت الانفجار العظيم أن الكون بدأ دون إله؟</summary>
-                     <div class="bsr-answer">
-                     <p>تصف النظرية تمدد الكون من حالة شديدة الكثافة والحرارة، ولا تقول شيئًا عمن أوجده. بل إن فكرة أن للكون الذي نرصده ماضيًا محدودًا كانت مزعجة لمن كان يقول بأزلية الكون.</p>
-                     </div>
-                     </details>
-                     <details id="q-evolution" data-cat="العلم">
-                     <summary>ما موقف المسلم من نظرية التطور؟</summary>
-                     <div class="bsr-answer">
-                     <p>لا بد من التفصيل، لأن الكلمة تُستعمل لأكثر من معنى. التغير داخل الأنواع والتكيف أمر مشاهد ولا إشكال فيه. أما القول بأن الحياة كلها نتاج عملية عمياء بلا قصد فهو زيادة فلسفية على البيانات، وليس نتيجة مخبرية.</p>
-                     <p>وأما خلق آدم عليه السلام فقد جاء فيه خبر الوحي بأنه خلق خاص مكرم، والمسلم يؤمن به لثبوته بالوحي. والمسألة تحتاج إلى بسط لا يكفيه جواب قصير.</p>
-                     </div>
-                     </details>
-                     <details id="q-gaps" data-cat="العلم">
-                     <summary>إذا فسر العلم المطر والمرض، فما حاجتنا إلى الله؟</summary>
-                     <div class="bsr-answer">
-                     <p>معرفة الآلية لا تلغي الفاعل. حين تعرف كيف يعمل محرك السيارة لا تستنتج أن لا أحد صنعه. والقرآن يستدل بالمطر والنبات والنجوم مع علم الناس بأسباب ظاهرة لها، لأن الدليل في النظام لا في الجهل به.</p>
-                     </div>
-                     </details>
-                     <details id="q-sunnah" data-cat="الوحي">
-                     <summary>القرآن يكفي، فلماذا السنة؟</summary>
-                     <div class="bsr-answer">
-                     <p>لأن القرآن نفسه أمر بطاعة الرسول ﷺ، وجعل من مهمته البيان. ومن أراد أن يصلي بالقرآن وحده فلن يجد فيه عدد الركعات ولا مقدار الزكاة.</p>
-                     <p><a href="article-sunnah-authority.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-hadith" data-cat="الوحي">
-                     <summary>كُتبت الأحاديث بعد مئتي سنة، فكيف نثق بها؟</summary>
-                     <div class="bsr-answer">
-                     <p>الكتابة بدأت في العهد النبوي، وجاء الجمع الرسمي في نحو سنة مئة للهجرة، وكتب مالك «الموطأ» في القرن الثاني. وكتب القرن الثالث انتقت من مادة مكتوبة ومروية قبلها بأسانيد معروفة.</p>
-                     <p><a href="article-sunnah-history.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-kitab" data-cat="الوحي">
-                     <summary>هل «الكتاب» في المصحف شيء غير «القرآن»؟</summary>
-                     <div class="bsr-answer">
-                     <p>لا. وصف القرآن نفسه بالاسمين معًا، وتبادلا الموضع في مطلعي سورتي الحجر والنمل. واختلاف الوصف لا يعني اختلاف الموصوف.</p>
-                     <p><a href="article-kitab-quran.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-copied" data-cat="الوحي">
-                     <summary>ألم ينقل النبي ﷺ القرآن من كتب من قبله؟</summary>
-                     <div class="bsr-answer">
-                     <p>التشابه في بعض القصص متوقع، لأن المصدر الأول واحد في التصور الإسلامي. لكن القرآن يخالف تلك الكتب في مواضع جوهرية من العقيدة وصورة الأنبياء، ولا يُعرف للنبي ﷺ معلم أخذ عنه، وقد تحدى القرآن قومه وهم أهل اللغة أن يأتوا بمثله.</p>
-                     </div>
-                     </details>
-                     <details id="q-preserved" data-cat="الوحي">
-                     <summary>هل القرآن محفوظ حقًا؟</summary>
-                     <div class="bsr-answer">
-                     <p>نُقل القرآن حفظًا في الصدور وكتابة في المصاحف معًا، ونقله جمع كبير عن جمع كبير في كل جيل. وجُمع في مصحف واحد في عهد أبي بكر رضي الله عنه، ونُسخ في عهد عثمان رضي الله عنه. والمخطوطات القديمة الباقية تشهد لهذا النقل.</p>
-                     <blockquote class="bsr-ayah">
-                     <p>﴿ إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ ﴾</p>
-                     <footer>سورة الحجر، الآية ٩</footer>
-                     </blockquote>
-                     </div>
-                     </details>
-                     <details id="q-evil" data-cat="القدر">
-                     <summary>إذا كان الله رحيمًا فلماذا يوجد الشر؟</summary>
-                     <div class="bsr-answer">
-                     <p>لأن الدنيا دار اختبار لا دار جزاء. والاستدلال بالشر على نفي وجود الله يحتاج إلى إثبات أنه لا حكمة منه، وعدم علمنا بالحكمة لا يعني عدم وجودها.</p>
-                     <p><a href="article-evil.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-qadar" data-cat="القدر">
-                     <summary>إذا كتب الله كل شيء، فلماذا يحاسبني؟</summary>
-                     <div class="bsr-answer">
-                     <p>علم الله بما ستختاره لا يجبرك عليه. إذا عرف المعلم من خبرته أن طالبًا سيرسب، فعلمه لم يرسبه. والله يعلم علمًا كاملًا، وأنت تختار وتشعر باختيارك، ولهذا تلوم من ظلمك ولا تقبل منه أن يعتذر بالقدر.</p>
-                     </div>
-                     </details>
-                     <details id="q-worship" data-cat="القدر">
-                     <summary>لماذا يحتاج الله إلى عبادتنا؟</summary>
-                     <div class="bsr-answer">
-                     <p>الله لا يحتاج إلى عبادتنا، ونحن الذين نحتاج إليها. الدواء ينفع المريض ولا ينفع الطبيب. والعبادة تصل الإنسان بغايته وتحرره من عبادة ما هو أدنى منه.</p>
-                     <blockquote class="bsr-ayah">
-                     <p>﴿ إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ وَإِن تَشۡكُرُواْ يَرۡضَهُ لَكُمۡۗ وَلَا تَزِرُ وَازِرَةࣱ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ ﴾</p>
-                     <footer>سورة الزمر، الآية ٧</footer>
-                     </blockquote>
-                     </div>
-                     </details>
-                     <details id="q-dua" data-cat="القدر">
-                     <summary>دعوت الله ولم يستجب لي، فهل يسمعني؟</summary>
-                     <div class="bsr-answer">
-                     <p>تأخر ما طلبته لا يعني أن دعاءك لم يُسمع. أخبر النبي ﷺ أن الداعي بين ثلاث: أن تُعجل له دعوته، أو تُدخر له في الآخرة، أو يُصرف عنه من السوء مثلها (رواه أحمد). وقد يطلب الإنسان ما يضره وهو لا يعلم.</p>
-                     <p>وإن كان وراء السؤال ألم لم يُحكَ، فنحن نحب أن نسمعك من صفحة <a href="ask.html">اسأل بصائر</a>.</p>
-                     </div>
-                     </details>
-                     <details id="q-moral" data-cat="المجتمع">
-                     <summary>ألا يمكن أن أكون إنسانًا صالحًا بلا دين؟</summary>
-                     <div class="bsr-answer">
-                     <p>قد يفعل غير المتدين خيرًا كثيرًا. والسؤال هو عن الأساس: لماذا يلزمني الخير حين يخالف مصلحتي ولا يراني أحد؟ في التصور المادي لا يوجد جواب ملزم، وفي الإيمان للأخلاق مصدر ومعنى وحساب.</p>
-                     <p><a href="article-materialism.html">اقرأ المقال كاملًا</a></p>
-                     </div>
-                     </details>
-                     <details id="q-wars" data-cat="المجتمع">
-                     <summary>الدين سبب الحروب، أليس الأفضل تركه؟</summary>
-                     <div class="bsr-answer">
-                     <p>سجل البشر حروبًا باسم القومية والأرض والمال والأيديولوجيا، ومن أكثرها ضحايا حربا القرن العشرين العالميتان، ولم تكونا حربين دينيتين. الناس يتقاتلون على المصالح ويرفعون لها أي راية متاحة. ومن يستغل الدين في الظلم يُحاكم إلى الدين نفسه.</p>
-                     </div>
-                     </details>
-                     <details id="q-women" data-cat="المجتمع">
-                     <summary>هل ظلم الإسلام المرأة؟</summary>
-                     <div class="bsr-answer">
-                     <p>يجب التمييز بين النص والممارسة. كثير مما يُنسب إلى الإسلام عادات يخالفها الإسلام، مثل حرمان المرأة من الميراث أو تزويجها بغير رضاها. والقرآن جعل الرجل والمرأة سواء في أصل التكليف والجزاء، ووزع بينهما حقوقًا وواجبات ينظر فيها إلى الأسرة كلها.</p>
-                     <blockquote class="bsr-hadith">
-                     <p>إنما النساء شقائق الرجال</p>
-                     <footer>رواه أبو داود والترمذي</footer>
-                     </blockquote>
-                     <p>والأحكام التفصيلية مثل الميراث والشهادة تحتاج إلى بسط مستقل، فاكتب إلينا إن كان سؤالك عن واحد منها.</p>
-                     </div>
-                     </details>
-                     <details id="q-hypocrites" data-cat="المجتمع">
-                     <summary>أكره الدين بسبب المتدينين، فماذا أفعل؟</summary>
-                     <div class="bsr-answer">
-                     <p>ألمك مفهوم، وقد يكون من آذاك أخطأ في حق الدين قبل أن يخطئ في حقك. لكن الطبيب الذي يدخن لا يبطل أن التدخين ضار. احكم على الدين بمصدره وبأفضل من حملوه، وأعط جرحك حقه من العلاج.</p>
-                     </div>
-                     </details>
-                     <details id="q-ask" data-cat="المجتمع">
-                     <summary>هل يحق لي أن أسأل، أم أن السؤال كفر؟</summary>
-                     <div class="bsr-answer">
-                     <p>السؤال بقصد المعرفة مشروع، والقرآن مليء بعبارة «يسألونك». والخواطر التي تهجم عليك وأنت تكرهها ليست كفرًا، بل وصف النبي ﷺ النفور منها بأنه صريح الإيمان.</p>
-                     <p><a href="article-doubt-waswas.html">اقرأ: بين الشك والوسواس</a></p>
-                     </div>
-                     </details>
-                     </div>
-                  </article>
-                  <aside class="bsr-aside">
-                     <nav class="bsr-sidenav" aria-label="صفحات قسم المعرفة">
-                     <h2>المعرفة</h2>
-                     <ul>
-                     <li><a href="articles.html">المقالات</a></li>
-                     <li><a href="doubts.html" aria-current="page">بنك الشبهات والردود</a></li>
-                     <li><a href="glossary.html">معجم المصطلحات</a></li>
-                     <li><a href="library.html">مكتبة القارئ</a></li>
-                     <li><a href="ask.html">اسأل بصائر</a></li>
-                     </ul>
-                     </nav>
-                     <div class="bsr-sidenav">
-                     <h2>عندك سؤال؟</h2>
-                     <p>اكتب سؤالك أو شبهتك، ويمكنك استخدام اسم مستعار.</p>
-                     <a class="bsr-btn" href="ask.html">اسأل بصائر</a>
-                     </div>
-                  </aside>
-               </div>
-            </div>
+         <section class="bsr-hero has-photo">
+         <div class="bsr-hero-bg" style="background-image:url(assets/img/pages/divide.webp)"></div>
+         <div class="bsr-hero-shapes" aria-hidden="true">
+         <span class="s1"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="s2"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <span class="l1"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
+         <span class="l2"><svg viewBox="0 0 60 190" aria-hidden="true"><path d="M30 0v70M22 78a8 8 0 0 1 16 0M18 78h24l6 18H12zM12 96h36l6 14-8 46H14L6 110zM14 156h32l-5 12H19zM30 168v14M6 110h48M30 96v60M19 96l-4 14 5 46M41 96l4 14-5 46"/><circle cx="30" cy="128" r="9"/><circle cx="30" cy="185" r="3"/></svg></span>
          </div>
+         <div class="container">
+         <ol class="bsr-crumbs">
+         <li><a href="index.html">الرئيسية</a></li>
+         <li><a href="articles.html">المعرفة</a></li>
+         <li aria-current="page">بنك الشبهات والردود</li>
+         </ol>
+         <h1 data-split>بنك الشبهات والردود</h1>
+         <p class="bsr-hero-lead wow fadeInUp" data-wow-duration=".9s" data-wow-delay="0.50s">أجوبة قصيرة عن أسئلة متكررة. الجواب المختصر يفتح الباب ولا يغلق الموضوع، ولذلك تجد مع كثير منها رابطًا للتوسع.</p>
+         </div>
+         </section>
+         <nav class="bsr-subnav" aria-label="صفحات قسم المعرفة">
+         <div class="container">
+         <ul>
+         <li><a href="articles.html">المقالات</a></li>
+         <li><a href="doubts.html" aria-current="page">بنك الشبهات والردود</a></li>
+         <li><a href="glossary.html">معجم المصطلحات</a></li>
+         <li><a href="library.html">مكتبة القارئ</a></li>
+         <li><a href="ask.html">اسأل بصائر</a></li>
+         </ul>
+         </div>
+         </nav>
+
+         <section class="bsr-s is-list is-cream">
+         <div class="container">
+         <div class="bsr-list">
+         <div class="bsr-tools" data-filter-tools>
+         <input type="search" placeholder="ابحث بكلمة، مثل: السنة، الشر، التطور" aria-label="ابحث في الشبهات">
+         <div class="bsr-filters">
+         <button type="button" data-cat="" aria-pressed="true">الكل</button>
+         <button type="button" data-cat="الله" aria-pressed="false">وجود الله</button>
+         <button type="button" data-cat="العلم" aria-pressed="false">العلم</button>
+         <button type="button" data-cat="الوحي" aria-pressed="false">القرآن والسنة</button>
+         <button type="button" data-cat="القدر" aria-pressed="false">القدر والحكمة</button>
+         <button type="button" data-cat="المجتمع" aria-pressed="false">الأخلاق والمجتمع</button>
+         </div>
+         </div>
+         <p class="bsr-empty" data-filter-empty hidden>لا توجد نتيجة بهذه الكلمة. جرّب كلمة أخرى، أو <a href="ask.html">أرسل سؤالك</a>.</p>
+         <div class="bsr-qa" data-filter-list>
+         <details id="q-creator" data-cat="الله">
+         <summary>إذا كان لكل شيء خالق، فمن خلق الله؟</summary>
+         <div class="bsr-answer">
+         <p>المقدمة غير صحيحة. فالقاعدة ليست أن لكل شيء خالقًا، بل أن كل ما له بداية فله سبب. والله لا بداية له، فالسؤال عمن خلقه سؤال عن بداية ما لا بداية له.</p>
+         <p><a href="article-who-created-god.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-seen" data-cat="الله">
+         <summary>لماذا لا نرى الله إن كان موجودًا؟</summary>
+         <div class="bsr-answer">
+         <p>عدم الرؤية لا يعني عدم الوجود. أنت لا ترى الجاذبية ولا الوعي ولا قوانين المنطق، وتعرفها بآثارها. والله ليس جسمًا من أجسام الكون حتى تبحث عنه أداة رصد، بل هو خالق الكون.</p>
+         <p>ولو كان ظاهرًا للعين في الدنيا لبطل معنى الإيمان والاختبار، فالإيمان بالغيب أول ما وُصف به المتقون في القرآن.</p>
+         </div>
+         </details>
+         <details id="q-chance" data-cat="الله">
+         <summary>ألا تفسر الصدفة وجود الكون والحياة؟</summary>
+         <div class="bsr-answer">
+         <p>الصدفة ليست فاعلًا. هي وصف لحدث لا نعرف سببه أو لم يُقصد. فلا يصح أن نقول إن الصدفة «أوجدت» شيئًا.</p>
+         <p>ثم إن الاحتمال يعمل داخل نظام موجود: لا بد من نرد وقوانين حتى نحسب احتمال الرقم. فمن أين جاء النظام نفسه؟</p>
+         </div>
+         </details>
+         <details id="q-burden" data-cat="الله">
+         <summary>المؤمن والملحد كلاهما لا يملك دليلًا، أليس كذلك؟</summary>
+         <div class="bsr-answer">
+         <p>من يقول «لا أعلم» لا يُطالب بدليل على جهله. أما من يقول «لا إله» فقد ادعى دعوى عن الوجود كله، وعليه الدليل كغيره. والمؤمن يقدم أدلته: حاجة الكون إلى موجد، ونظامه، وفطرة الإنسان، ودلائل النبوة. فالنقاش في قوة الأدلة لا في غيابها.</p>
+         </div>
+         </details>
+         <details id="q-birth" data-cat="الله">
+         <summary>لو وُلدت في بلد آخر لكنت على دين آخر، فما قيمة ديني؟</summary>
+         <div class="bsr-answer">
+         <p>مصدر الاعتقاد لا يحدد صحته. لو وُلدت في بلد آخر فقد لا تعلم أن الأرض كروية، ولا يؤثر هذا في شكل الأرض. والحجة نفسها تنطبق على الملحد الذي نشأ في بيئة ملحدة.</p>
+         <p>الذي تدل عليه هذه الملاحظة أن على الإنسان أن يبحث ولا يكتفي بالتقليد. وفي الإسلام لا يُحاسب من لم تبلغه الرسالة كمن بلغته فردها.</p>
+         </div>
+         </details>
+         <details id="q-science" data-cat="العلم">
+         <summary>هل يتعارض الإسلام مع العلم؟</summary>
+         <div class="bsr-answer">
+         <p>العلم التجريبي لا يتعارض مع الإيمان لأنه يصف كيف تعمل الطبيعة، ولا يتناول من أوجدها ولماذا. الذي يتعارض مع الإيمان هو العلموية، وهي موقف فلسفي يقول إن المختبر هو طريق المعرفة الوحيد، وهذا القول نفسه لم يثبت في مختبر.</p>
+         <p><a href="article-science-faith.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-bigbang" data-cat="العلم">
+         <summary>ألم يثبت الانفجار العظيم أن الكون بدأ دون إله؟</summary>
+         <div class="bsr-answer">
+         <p>تصف النظرية تمدد الكون من حالة شديدة الكثافة والحرارة، ولا تقول شيئًا عمن أوجده. بل إن فكرة أن للكون الذي نرصده ماضيًا محدودًا كانت مزعجة لمن كان يقول بأزلية الكون.</p>
+         </div>
+         </details>
+         <details id="q-evolution" data-cat="العلم">
+         <summary>ما موقف المسلم من نظرية التطور؟</summary>
+         <div class="bsr-answer">
+         <p>لا بد من التفصيل، لأن الكلمة تُستعمل لأكثر من معنى. التغير داخل الأنواع والتكيف أمر مشاهد ولا إشكال فيه. أما القول بأن الحياة كلها نتاج عملية عمياء بلا قصد فهو زيادة فلسفية على البيانات، وليس نتيجة مخبرية.</p>
+         <p>وأما خلق آدم عليه السلام فقد جاء فيه خبر الوحي بأنه خلق خاص مكرم، والمسلم يؤمن به لثبوته بالوحي. والمسألة تحتاج إلى بسط لا يكفيه جواب قصير.</p>
+         </div>
+         </details>
+         <details id="q-gaps" data-cat="العلم">
+         <summary>إذا فسر العلم المطر والمرض، فما حاجتنا إلى الله؟</summary>
+         <div class="bsr-answer">
+         <p>معرفة الآلية لا تلغي الفاعل. حين تعرف كيف يعمل محرك السيارة لا تستنتج أن لا أحد صنعه. والقرآن يستدل بالمطر والنبات والنجوم مع علم الناس بأسباب ظاهرة لها، لأن الدليل في النظام لا في الجهل به.</p>
+         </div>
+         </details>
+         <details id="q-sunnah" data-cat="الوحي">
+         <summary>القرآن يكفي، فلماذا السنة؟</summary>
+         <div class="bsr-answer">
+         <p>لأن القرآن نفسه أمر بطاعة الرسول ﷺ، وجعل من مهمته البيان. ومن أراد أن يصلي بالقرآن وحده فلن يجد فيه عدد الركعات ولا مقدار الزكاة.</p>
+         <p><a href="article-sunnah-authority.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-hadith" data-cat="الوحي">
+         <summary>كُتبت الأحاديث بعد مئتي سنة، فكيف نثق بها؟</summary>
+         <div class="bsr-answer">
+         <p>الكتابة بدأت في العهد النبوي، وجاء الجمع الرسمي في نحو سنة مئة للهجرة، وكتب مالك «الموطأ» في القرن الثاني. وكتب القرن الثالث انتقت من مادة مكتوبة ومروية قبلها بأسانيد معروفة.</p>
+         <p><a href="article-sunnah-history.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-kitab" data-cat="الوحي">
+         <summary>هل «الكتاب» في المصحف شيء غير «القرآن»؟</summary>
+         <div class="bsr-answer">
+         <p>لا. وصف القرآن نفسه بالاسمين معًا، وتبادلا الموضع في مطلعي سورتي الحجر والنمل. واختلاف الوصف لا يعني اختلاف الموصوف.</p>
+         <p><a href="article-kitab-quran.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-copied" data-cat="الوحي">
+         <summary>ألم ينقل النبي ﷺ القرآن من كتب من قبله؟</summary>
+         <div class="bsr-answer">
+         <p>التشابه في بعض القصص متوقع، لأن المصدر الأول واحد في التصور الإسلامي. لكن القرآن يخالف تلك الكتب في مواضع جوهرية من العقيدة وصورة الأنبياء، ولا يُعرف للنبي ﷺ معلم أخذ عنه، وقد تحدى القرآن قومه وهم أهل اللغة أن يأتوا بمثله.</p>
+         </div>
+         </details>
+         <details id="q-preserved" data-cat="الوحي">
+         <summary>هل القرآن محفوظ حقًا؟</summary>
+         <div class="bsr-answer">
+         <p>نُقل القرآن حفظًا في الصدور وكتابة في المصاحف معًا، ونقله جمع كبير عن جمع كبير في كل جيل. وجُمع في مصحف واحد في عهد أبي بكر رضي الله عنه، ونُسخ في عهد عثمان رضي الله عنه. والمخطوطات القديمة الباقية تشهد لهذا النقل.</p>
+         <blockquote class="bsr-ayah">
+         <p>﴿ إِنَّا نَحۡنُ نَزَّلۡنَا ٱلذِّكۡرَ وَإِنَّا لَهُۥ لَحَٰفِظُونَ ﴾</p>
+         <footer>سورة الحجر، الآية ٩</footer>
+         </blockquote>
+         </div>
+         </details>
+         <details id="q-evil" data-cat="القدر">
+         <summary>إذا كان الله رحيمًا فلماذا يوجد الشر؟</summary>
+         <div class="bsr-answer">
+         <p>لأن الدنيا دار اختبار لا دار جزاء. والاستدلال بالشر على نفي وجود الله يحتاج إلى إثبات أنه لا حكمة منه، وعدم علمنا بالحكمة لا يعني عدم وجودها.</p>
+         <p><a href="article-evil.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-qadar" data-cat="القدر">
+         <summary>إذا كتب الله كل شيء، فلماذا يحاسبني؟</summary>
+         <div class="bsr-answer">
+         <p>علم الله بما ستختاره لا يجبرك عليه. إذا عرف المعلم من خبرته أن طالبًا سيرسب، فعلمه لم يرسبه. والله يعلم علمًا كاملًا، وأنت تختار وتشعر باختيارك، ولهذا تلوم من ظلمك ولا تقبل منه أن يعتذر بالقدر.</p>
+         </div>
+         </details>
+         <details id="q-worship" data-cat="القدر">
+         <summary>لماذا يحتاج الله إلى عبادتنا؟</summary>
+         <div class="bsr-answer">
+         <p>الله لا يحتاج إلى عبادتنا، ونحن الذين نحتاج إليها. الدواء ينفع المريض ولا ينفع الطبيب. والعبادة تصل الإنسان بغايته وتحرره من عبادة ما هو أدنى منه.</p>
+         <blockquote class="bsr-ayah">
+         <p>﴿ إِن تَكۡفُرُواْ فَإِنَّ ٱللَّهَ غَنِيٌّ عَنكُمۡۖ وَلَا يَرۡضَىٰ لِعِبَادِهِ ٱلۡكُفۡرَۖ وَإِن تَشۡكُرُواْ يَرۡضَهُ لَكُمۡۗ وَلَا تَزِرُ وَازِرَةࣱ وِزۡرَ أُخۡرَىٰۚ ثُمَّ إِلَىٰ رَبِّكُم مَّرۡجِعُكُمۡ فَيُنَبِّئُكُم بِمَا كُنتُمۡ تَعۡمَلُونَۚ إِنَّهُۥ عَلِيمُۢ بِذَاتِ ٱلصُّدُورِ ﴾</p>
+         <footer>سورة الزمر، الآية ٧</footer>
+         </blockquote>
+         </div>
+         </details>
+         <details id="q-dua" data-cat="القدر">
+         <summary>دعوت الله ولم يستجب لي، فهل يسمعني؟</summary>
+         <div class="bsr-answer">
+         <p>تأخر ما طلبته لا يعني أن دعاءك لم يُسمع. أخبر النبي ﷺ أن الداعي بين ثلاث: أن تُعجل له دعوته، أو تُدخر له في الآخرة، أو يُصرف عنه من السوء مثلها (رواه أحمد). وقد يطلب الإنسان ما يضره وهو لا يعلم.</p>
+         <p>وإن كان وراء السؤال ألم لم يُحكَ، فنحن نحب أن نسمعك من صفحة <a href="ask.html">اسأل بصائر</a>.</p>
+         </div>
+         </details>
+         <details id="q-moral" data-cat="المجتمع">
+         <summary>ألا يمكن أن أكون إنسانًا صالحًا بلا دين؟</summary>
+         <div class="bsr-answer">
+         <p>قد يفعل غير المتدين خيرًا كثيرًا. والسؤال هو عن الأساس: لماذا يلزمني الخير حين يخالف مصلحتي ولا يراني أحد؟ في التصور المادي لا يوجد جواب ملزم، وفي الإيمان للأخلاق مصدر ومعنى وحساب.</p>
+         <p><a href="article-materialism.html">اقرأ المقال كاملًا</a></p>
+         </div>
+         </details>
+         <details id="q-wars" data-cat="المجتمع">
+         <summary>الدين سبب الحروب، أليس الأفضل تركه؟</summary>
+         <div class="bsr-answer">
+         <p>سجل البشر حروبًا باسم القومية والأرض والمال والأيديولوجيا، ومن أكثرها ضحايا حربا القرن العشرين العالميتان، ولم تكونا حربين دينيتين. الناس يتقاتلون على المصالح ويرفعون لها أي راية متاحة. ومن يستغل الدين في الظلم يُحاكم إلى الدين نفسه.</p>
+         </div>
+         </details>
+         <details id="q-women" data-cat="المجتمع">
+         <summary>هل ظلم الإسلام المرأة؟</summary>
+         <div class="bsr-answer">
+         <p>يجب التمييز بين النص والممارسة. كثير مما يُنسب إلى الإسلام عادات يخالفها الإسلام، مثل حرمان المرأة من الميراث أو تزويجها بغير رضاها. والقرآن جعل الرجل والمرأة سواء في أصل التكليف والجزاء، ووزع بينهما حقوقًا وواجبات ينظر فيها إلى الأسرة كلها.</p>
+         <blockquote class="bsr-hadith">
+         <p>إنما النساء شقائق الرجال</p>
+         <footer>رواه أبو داود والترمذي</footer>
+         </blockquote>
+         <p>والأحكام التفصيلية مثل الميراث والشهادة تحتاج إلى بسط مستقل، فاكتب إلينا إن كان سؤالك عن واحد منها.</p>
+         </div>
+         </details>
+         <details id="q-hypocrites" data-cat="المجتمع">
+         <summary>أكره الدين بسبب المتدينين، فماذا أفعل؟</summary>
+         <div class="bsr-answer">
+         <p>ألمك مفهوم، وقد يكون من آذاك أخطأ في حق الدين قبل أن يخطئ في حقك. لكن الطبيب الذي يدخن لا يبطل أن التدخين ضار. احكم على الدين بمصدره وبأفضل من حملوه، وأعط جرحك حقه من العلاج.</p>
+         </div>
+         </details>
+         <details id="q-ask" data-cat="المجتمع">
+         <summary>هل يحق لي أن أسأل، أم أن السؤال كفر؟</summary>
+         <div class="bsr-answer">
+         <p>السؤال بقصد المعرفة مشروع، والقرآن مليء بعبارة «يسألونك». والخواطر التي تهجم عليك وأنت تكرهها ليست كفرًا، بل وصف النبي ﷺ النفور منها بأنه صريح الإيمان.</p>
+         <p><a href="article-doubt-waswas.html">اقرأ: بين الشك والوسواس</a></p>
+         </div>
+         </details>
+         </div>
+         </div>
+         </div>
+         </section>
 
          <section class="bsr-band">
-            <div class="container">
-               <div class="bsr-band-in">
-                  <div>
-                     <h2>لم تجد سؤالك؟</h2>
-                     <p>اكتبه لنا كما هو، ويمكنك استخدام اسم مستعار.</p>
-                  </div>
-                  <a class="bsr-btn is-light" href="ask.html">اسأل بصائر</a>
-               </div>
-            </div>
+         <span class="bsr-band-st" aria-hidden="true"><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 64 16h20v20l14 14-14 14v20H64L50 98 36 84H16V64L2 50l14-14V16h20z"/><path d="M50 18 59 27h14v14l9 9-9 9v14H59l-9 9-9-9H27V59l-9-9 9-9V27h14z"/></svg></span>
+         <div class="container">
+         <div class="bsr-band-in">
+         <div class="wow fadeInRight" data-wow-duration=".9s" data-wow-delay="0.10s">
+         <h2>لم تجد سؤالك؟</h2>
+         <p>اكتبه لنا كما هو، ويمكنك استخدام اسم مستعار.</p>
+         </div>
+         <a class="bsr-btn is-light wow fadeInLeft" data-wow-duration=".9s" data-wow-delay="0.22s" href="ask.html">اسأل بصائر<i class="fa-regular fa-arrow-left" aria-hidden="true"></i></a>
+         </div>
+         </div>
          </section>
+
+         <a class="bsr-next-p" href="glossary.html">
+         <span class="bsr-next-bg" style="background-image:url(assets/img/pages/mushaf.webp)"></span>
+         <span class="container">
+         <small>الصفحة التالية</small>
+         <b>معجم المصطلحات</b>
+         <i class="fa-light fa-arrow-left" aria-hidden="true"></i>
+         </span>
+         </a>
 
       </main>
 
@@ -709,6 +720,7 @@
       <script src="assets/js/purecounter.js"></script>
       <script src="assets/js/wow.js"></script>
       <script src="assets/js/isotope-pkgd.js"></script>
+      <script src="assets/js/parallax.js"></script>
       <script src="assets/js/hover-reveal.js"></script>
       <script src="assets/js/tween-max.js"></script>
       <script src="assets/js/imagesloaded-pkgd.js"></script>
