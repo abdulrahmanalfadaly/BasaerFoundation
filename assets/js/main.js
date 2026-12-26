@@ -85,6 +85,14 @@
 				self.on("click", toggleDropdown);
 				$(arrowBtn).on("click", toggleDropdown);
 		});
+
+		// Close the menu when a link to a section of the current page is tapped
+		$(mobileNavContainer).on("click", "a[href*='#']", function () {
+			if (this.hash && this.pathname === window.location.pathname) {
+				$(".offcanvas__area").removeClass("offcanvas-opened");
+				$(".body-overlay").removeClass("opened");
+			}
+		});
 	}
 
 	// Mega menu hover width
@@ -335,11 +343,6 @@
 		loop: true,
 		autoplay: {
 			delay: 3500,
-		},
-		// Navigation arrows
-		pagination: {
-			el: ".tp-program-dot",
-			clickable: true,
 		},
 	});
 

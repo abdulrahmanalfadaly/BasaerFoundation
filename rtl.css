@@ -3871,3 +3871,8 @@
     border-left: none;
   }
 }
+
+/* Keep symbols after the number: 30M+ instead of +30M */
+.tp-counter-count {
+  direction: ltr;
+}

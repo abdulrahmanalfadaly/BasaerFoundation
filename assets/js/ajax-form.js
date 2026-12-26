@@ -6,6 +6,15 @@ $(function() {
 	// Get the messages div.
 	var formMessages = $('.ajax-response');
 
+	// The message element is hidden in the page until there is something to say.
+	function showMessage(text, ok) {
+		formMessages
+			.toggleClass('success text-success', ok)
+			.toggleClass('error text-danger', !ok)
+			.text(text)
+			.show();
+	}
+
 	// Set up an event listener for the contact form.
 	$(form).submit(function(e) {
 		// Stop the browser from submitting the form.
@@ -21,27 +30,19 @@ $(function() {
 			data: formData
 		})
 		.done(function(response) {
-			// Make sure that the formMessages div has the 'success' class.
-			$(formMessages).removeClass('error');
-			$(formMessages).addClass('success');
-
-			// Set the message text.
-			$(formMessages).text(response);
+			showMessage(response, true);
 
 			// Clear the form.
 			$('#contact-form input,#contact-form textarea').val('');
 		})
 		.fail(function(data) {
-			// Make sure that the formMessages div has the 'error' class.
-			$(formMessages).removeClass('success');
-			$(formMessages).addClass('error');
+			var text = $.trim(data.responseText || '');
 
-			// Set the message text.
-			if (data.responseText !== '') {
-				$(formMessages).text(data.responseText);
-			} else {
-				$(formMessages).text('Oops! An error occured and your message could not be sent.');
+			// The server may answer with its own HTML error page, which is not for visitors.
+			if (text === '' || text.charAt(0) === '<') {
+				text = 'تعذّر إرسال الرسالة. حاول مرة أخرى أو راسلنا عبر واتساب.';
 			}
+			showMessage(text, false);
 		});
 	});
 
