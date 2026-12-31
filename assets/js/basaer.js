@@ -234,3 +234,43 @@
 		note.hidden = false;
 	});
 })();
+
+// ---------------------------------------------------------------------------
+// Menus from the keyboard: Escape closes them, and focus follows the side menu.
+// ---------------------------------------------------------------------------
+(function () {
+	var area = document.querySelector('.offcanvas__area');
+	var open = document.querySelector('.offcanvas-open-btn');
+	var close = document.querySelector('.offcanvas-close-btn');
+	if (area && open && close) {
+		open.addEventListener('click', function () {
+			setTimeout(function () { close.focus(); }, 350);
+		});
+		close.addEventListener('click', function () { open.focus(); });
+	}
+	Array.prototype.forEach.call(document.querySelectorAll('.tp-main-menu-mobile .dropdown-toggle-btn'), function (button) {
+		button.type = 'button';
+		button.setAttribute('aria-label', 'عرض روابط ' + button.parentNode.textContent.trim());
+	});
+	document.addEventListener('keydown', function (e) {
+		if (e.key !== 'Escape') {
+			return;
+		}
+		if (area && area.classList.contains('offcanvas-opened')) {
+			close.click();
+			return;
+		}
+		var item = document.activeElement.closest('.main-menu > nav > ul > li.has-dropdown');
+		if (item) {
+			item.classList.add('is-shut');
+			item.querySelector('a').focus();
+		}
+	});
+	Array.prototype.forEach.call(document.querySelectorAll('.main-menu > nav > ul > li.has-dropdown'), function (item) {
+		item.addEventListener('focusout', function (e) {
+			if (!item.contains(e.relatedTarget)) {
+				item.classList.remove('is-shut');
+			}
+		});
+	});
+})();

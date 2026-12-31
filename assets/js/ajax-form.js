@@ -37,11 +37,18 @@ $(function() {
 		// Serialize the form data.
 		var formData = $(form).serialize();
 
+		// One click sends one message, and the visitor sees that it is on its way.
+		var button = $(form).find('[type="submit"]').prop('disabled', true);
+		showMessage('جارٍ الإرسال...', true);
+
 		// Submit the form using AJAX.
 		$.ajax({
 			type: 'POST',
 			url: $(form).attr('action'),
 			data: formData
+		})
+		.always(function() {
+			button.prop('disabled', false);
 		})
 		.done(function(response) {
 			showMessage(response, true);

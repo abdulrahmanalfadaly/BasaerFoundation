@@ -731,3 +731,24 @@ html { interpolate-size: allow-keywords; }
 .bsr-wv h3 { max-width: 270px; margin: 0 auto; padding-bottom: 6px; }
 .is-cream .bsr-wv h3, .is-cream .bsr-wv p { background: var(--bsr-cream); }
 .bsr-sn > .bsr-btn { margin-top: 24px; }
+
+/* Keyboard visitors: the header menus open on focus too, and the closed side menu is skipped. */
+.main-menu > nav > ul > li:focus-within > :is(.tp-submenu, .tp-megamenu-main) { visibility: visible; opacity: 1; transform: scale(1); }
+.main-menu > nav > ul > li.is-shut:not(:hover) > :is(.tp-submenu, .tp-megamenu-main) { visibility: hidden; opacity: 0; }
+.offcanvas__area { visibility: hidden; transition: transform .3s linear, visibility 0s .3s; }
+.offcanvas__area.offcanvas-opened { visibility: visible; transition: transform .3s linear; }
+
+/* The header stays above the page: the hero's words were showing through the open menus. */
+.header-area { z-index: 50; }
+.tp-megamenu-small-cta-btn .tp-btn { background: var(--bsr-gold); color: #1d2b20; }
+.tp-megamenu-small-cta-btn .tp-btn:hover { background: #fff; color: var(--bsr-green); }
+.tp-contact-input label { color: var(--bsr-green); }
+
+/* The two cards in the production menu: the template's cartoons sat under the titles, so Basaer's own pictures stand beside them. */
+.tp-megamenu-fullwidth-item { overflow: hidden; }
+.tp-megamenu-fullwidth-content { flex: 1; position: relative; z-index: 1; }
+.tp-megamenu-fullwidth-content-thumb { flex: 0 0 34%; align-self: stretch; position: relative; right: auto; left: auto; margin: 0; }
+.tp-megamenu-fullwidth-content .tp-megamenu-fullwidth-content-title { font-size: 21px; }
+.tp-megamenu-fullwidth-content.tp-megamenu-fullwidth-content { padding: 26px 24px 26px 8px; }
+.tp-megamenu-fullwidth-content-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; margin: 0; object-fit: cover; border-radius: 8px 0 0 8px; content: url("../img/pages/study.webp"); }
+.tp-megamenu-fullwidth-item.bg .tp-megamenu-fullwidth-content-thumb img { content: url("../img/pages/broadcast.webp"); }
