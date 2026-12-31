@@ -725,3 +725,9 @@ html { interpolate-size: allow-keywords; }
   .bsr-js [data-split] .w > span, .bsr-js [data-words] .q, .bsr-js .bsr-br-t i { opacity: 1; transform: none; }
   .bsr-u-line path, .bsr-js .bsr-wv .f { stroke-dashoffset: 0 !important; }
 }
+
+/* The wave runs behind the steps, not through their words */
+.bsr-wv h3, .bsr-wv p { position: relative; background: #fff; }
+.bsr-wv h3 { max-width: 270px; margin: 0 auto; padding-bottom: 6px; }
+.is-cream .bsr-wv h3, .is-cream .bsr-wv p { background: var(--bsr-cream); }
+.bsr-sn > .bsr-btn { margin-top: 24px; }

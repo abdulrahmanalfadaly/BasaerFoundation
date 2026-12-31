@@ -15,6 +15,20 @@ $(function() {
 			.show();
 	}
 
+	// When the message could not be sent, offer the same words by email or WhatsApp.
+	function offerDirect() {
+		var value = function (name) { return $.trim($(form).find('[name="' + name + '"]').val() || ''); };
+		var body = value('message') + '\n\n' + value('name') + '\n' + value('email');
+		var links = $('<span class="bsr-fallback"></span>');
+		$('<a>أرسلها بالبريد</a>')
+			.attr('href', 'mailto:basaerfoundation.org@gmail.com?subject=' + encodeURIComponent(value('subject')) + '&body=' + encodeURIComponent(body))
+			.appendTo(links);
+		$('<a target="_blank" rel="noopener">أرسلها عبر واتساب</a>')
+			.attr('href', 'https://wa.me/447403616120?text=' + encodeURIComponent(value('subject') + '\n\n' + body))
+			.appendTo(links);
+		formMessages.append(links);
+	}
+
 	// Set up an event listener for the contact form.
 	$(form).submit(function(e) {
 		// Stop the browser from submitting the form.
@@ -40,9 +54,13 @@ $(function() {
 
 			// The server may answer with its own HTML error page, which is not for visitors.
 			if (text === '' || text.charAt(0) === '<') {
-				text = 'تعذّر إرسال الرسالة. حاول مرة أخرى أو راسلنا عبر واتساب.';
+				text = 'تعذّر إرسال الرسالة من الموقع الآن. رسالتك محفوظة في النموذج، ويمكنك إرسالها بإحدى الطريقتين:';
 			}
 			showMessage(text, false);
+			// 400 means that a field needs correcting, so the form itself still works.
+			if (data.status !== 400) {
+				offerDirect();
+			}
 		});
 	});
 

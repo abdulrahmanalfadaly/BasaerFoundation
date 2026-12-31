@@ -206,3 +206,31 @@
 		strip.scrollLeft += current.getBoundingClientRect().left + current.offsetWidth / 2 - strip.getBoundingClientRect().left - strip.clientWidth / 2;
 	}
 })();
+
+// ---------------------------------------------------------------------------
+// Footer: the current year, and the newsletter box. The site has no mailing
+// service yet, so the box prepares the visitor's request as an email to Basaer.
+// ---------------------------------------------------------------------------
+(function () {
+	Array.prototype.forEach.call(document.querySelectorAll('[data-year]'), function (el) {
+		el.textContent = Math.max(2026, new Date().getFullYear());
+	});
+
+	var form = document.querySelector('.bsr-news-form');
+	if (!form) {
+		return;
+	}
+	var note = document.createElement('p');
+	note.className = 'bsr-form-note';
+	note.setAttribute('role', 'status');
+	note.hidden = true;
+	form.appendChild(note);
+	form.addEventListener('submit', function (e) {
+		e.preventDefault();
+		var email = form.querySelector('input[type="email"]').value.trim();
+		window.location.href = 'mailto:basaerfoundation.org@gmail.com?subject=' + encodeURIComponent('الاشتراك في أخبار بصائر') +
+			'&body=' + encodeURIComponent('أرغب في تلقي أخبار بصائر على هذا البريد: ' + email);
+		note.textContent = 'فتحنا لك رسالة جاهزة في تطبيق البريد. أرسلها لنضيفك إلى قائمة الأخبار، وإن لم تظهر فراسلنا على basaerfoundation.org@gmail.com.';
+		note.hidden = false;
+	});
+})();

@@ -314,3 +314,92 @@ html:has(.bsr) { scroll-behavior: smooth; }
 @media (min-width: 1200px) and (max-width: 1399px) {
   .tp-header-1 .main-menu nav > ul > li { margin: 0 9px; }
 }
+
+/* ---------- Main pages: the template's own colours replaced by the brand's ---------- */
+:root {
+  --tp-theme-secondary: #846617;
+  --tp-theme-7: #2d4933;
+  --tp-theme-9: #2d4933;
+  --tp-heading-2: #1e3324;
+  --tp-heading-3: #1e3324;
+  --tp-blue-1: #f6f4ee;
+  --tp-dashboard-primary: #2d4933;
+  --tp-dashboard-secondary: #2d4933;
+}
+.back-to-top-btn { background: var(--bsr-green); }
+.back-to-top-btn:hover { background: var(--bsr-gold); color: #1c1705; }
+a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
+  outline: 3px solid var(--bsr-gold);
+  outline-offset: 3px;
+}
+.bsr-x { display: inline-block; vertical-align: -.125em; }
+.tp-header-info-item span a[href^="mailto"] { color: inherit; }
+.tp-breadcrumb__bg { background-size: cover; background-position: center; background-repeat: no-repeat; }
+
+/* Hero: second button beside the first */
+.tp-hero-btn { display: flex; flex-wrap: wrap; gap: 14px; }
+.bsr-hero-ghost { border: 2px solid rgba(255, 255, 255, .75); background: transparent; color: #fff; }
+.bsr-hero-ghost:hover { border-color: #fff; background: #fff; color: var(--bsr-green-dark); }
+
+/* Counters: room for the source under each number */
+.tp-counter-item p { padding: 0 14px; font-size: 17px; line-height: 1.65; color: rgba(255, 255, 255, .88); }
+.tp-counter-item p small { display: inline-block; margin-top: 6px; color: #e7cf8f; font-size: 13.5px; font-weight: 400; }
+.tp-counter-count small { font-size: 34px; font-style: normal; letter-spacing: 0; }
+
+/* Links on the coloured cards of the partnerships page */
+#volunteer .bsr-more, #donate .bsr-more, #endowment .bsr-more { display: block; margin: 0 0 20px; padding: 0; color: #fff; }
+#volunteer .bsr-more:hover, #donate .bsr-more:hover, #endowment .bsr-more:hover { color: #f0dba6; }
+
+/* About: values band, units and vision arrow */
+.tp-mission-feature-bg { position: relative; background-color: var(--bsr-green); background-blend-mode: luminosity; }
+.bsr-choose-arrow { line-height: 1; }
+.tp-our-mission-thumb { filter: none; }
+.tp-our-mission-thumb img { width: 100%; border-radius: 18px; transform: none; }
+.tp-our-mission-item.about { gap: 24px; padding: 18px; }
+.tp-our-mission-item.about .tp-our-mission-item-content { flex: 1 1 0; min-width: 0; margin: 0; padding: 6px 14px; }
+.tp-our-mission-item.about .tp-our-mission-item-title { font-size: 25px; line-height: 1.5; margin-bottom: 8px; }
+.tp-our-mission-item.about .tp-our-mission-item-content p { margin: 0; line-height: 1.85; }
+.tp-our-mission-item.about .tp-our-mission-item-thumb { flex: 0 0 210px; width: 210px; height: 150px; margin: 0; }
+.tp-our-mission-item.about .tp-our-mission-item-thumb > div { display: block; height: 100%; -webkit-mask: none; mask: none; border-radius: 12px; }
+.tp-our-mission-item.about .tp-our-mission-item-thumb img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 991px) {
+  .tp-our-mission-thumb img { width: 100%; max-height: 320px; object-fit: cover; }
+}
+@media (max-width: 767px) {
+  .tp-our-mission-item.about { flex-direction: column-reverse; align-items: stretch !important; gap: 14px; }
+  .tp-our-mission-item.about .tp-our-mission-item-thumb { flex-basis: auto; width: 100%; height: 170px; }
+}
+
+/* Footer newsletter and form messages */
+.bsr-form-note { margin: 0 0 18px; color: var(--bsr-body); font-size: 15px; line-height: 1.8; }
+.bsr-fallback { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.bsr-fallback a { padding: 8px 20px; border: 1px solid var(--bsr-green); border-radius: 8px; background: #fff; color: var(--bsr-green); font-size: 15px; font-weight: 700; }
+.bsr-fallback a:hover { background: var(--bsr-green); color: #fff; }
+
+/* Two-column tables fit a phone without scrolling sideways */
+@media (max-width: 575px) {
+  .bsr-table table:not(:has(tr > :nth-child(3))) { min-width: 0; }
+  .bsr-table th, .bsr-table td, .is-table .bsr-table th, .is-table .bsr-table td { padding: 14px 14px; }
+}
+
+/* Main pages: details */
+h1 > a, h2 > a, h3 > a, h4 > a, h1 > span, h2 > span, h3 > span:not(.purecounter), h4 > span { font-family: inherit; }
+[dir="rtl"] .tp-btn > span svg, [dir="rtl"] .tp-event-inner-btn a > span svg { transform: scaleX(-1); }
+.tp-counter-wrap.grey-bg, .tp-counter-wrap.pt-90 { margin-top: 0; }
+.tp-counter-count:has(small) { direction: rtl; }
+.tp-testimonial-themebg-shape path { fill: #c19c40; opacity: .35; }
+.tp-about-4-video a { background: rgba(193, 156, 64, .22); color: var(--bsr-green); }
+.tp-about-4-video a:hover { background: var(--bsr-green); color: #fff; }
+.tp-mission-feature-bg.pt-50 { padding: 44px 26px; border-radius: 18px; overflow: hidden; }
+@media (min-width: 992px) {
+  .tp-our-mission-thumb img { aspect-ratio: 3 / 4; object-fit: cover; object-position: 9% center; }
+}
+.tp-blog-thumb img { aspect-ratio: 8 / 5; object-fit: cover; }
+.tp-blog-content > .tp-blog-meta:last-child { padding-bottom: 28px; }
+.tp-event-inner-thumb img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; }
+a.social-twit { color: #1f2620; }
+a:hover.social-twit { border-color: #1f2620; }
+a[style*="width:65px"] .bsr-x { font-size: 24px; }
+@media (max-width: 767px) {
+  #reports .tp-underline-shape-4, #shahrouri .tp-section-title svg, #digital .tp-section-title svg { display: none; }
+}
