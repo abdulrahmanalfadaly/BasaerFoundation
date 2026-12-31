@@ -274,3 +274,42 @@
 		});
 	});
 })();
+
+// ---------------------------------------------------------------------------
+// Clips that open in a player over the page. Without it, the link opens the file.
+// ---------------------------------------------------------------------------
+(function () {
+	var clips = document.querySelectorAll('.bsr-clip');
+	if (!clips.length || !window.HTMLDialogElement) {
+		return;
+	}
+	var player = document.createElement('dialog');
+	player.className = 'bsr-player';
+	player.innerHTML = '<button type="button" aria-label="إغلاق"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button><video controls playsinline></video>';
+	document.body.appendChild(player);
+	var video = player.querySelector('video');
+	player.querySelector('button').addEventListener('click', function () { player.close(); });
+	player.addEventListener('click', function (e) {
+		if (e.target === player) {
+			player.close();
+		}
+	});
+	player.addEventListener('close', function () {
+		video.pause();
+		video.removeAttribute('src');
+		video.load();
+	});
+	Array.prototype.forEach.call(clips, function (clip) {
+		clip.addEventListener('click', function (e) {
+			e.preventDefault();
+			player.setAttribute('aria-label', clip.querySelector('.bsr-vd-t').textContent);
+			video.poster = clip.querySelector('img').src;
+			video.src = clip.href;
+			player.showModal();
+			var started = video.play();
+			if (started) {
+				started.catch(function () {});
+			}
+		});
+	});
+})();

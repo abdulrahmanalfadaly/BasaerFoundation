@@ -752,3 +752,23 @@ html { interpolate-size: allow-keywords; }
 .tp-megamenu-fullwidth-content.tp-megamenu-fullwidth-content { padding: 26px 24px 26px 8px; }
 .tp-megamenu-fullwidth-content-thumb img { position: absolute; inset: 0; width: 100%; height: 100%; max-width: none; margin: 0; object-fit: cover; border-radius: 8px 0 0 8px; content: url("../img/pages/study.webp"); }
 .tp-megamenu-fullwidth-item.bg .tp-megamenu-fullwidth-content-thumb img { content: url("../img/pages/broadcast.webp"); }
+
+/* ---------- Upright clips and their player ---------- */
+.bsr-vds.is-tall { max-width: 960px; margin: 0 auto; }
+.is-tall .bsr-vd-img img, .bsr-clips .bsr-vd-img img { height: auto; aspect-ratio: 9 / 16; }
+.bsr-clips-h { margin: 64px 0 24px; color: #fff; font-size: clamp(24px, 2.4vw, 32px); }
+.bsr-clips { display: flex; gap: 22px; margin: 0; padding: 4px 4px 22px; list-style: none; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--bsr-gold) rgba(255, 255, 255, .15); }
+.bsr-clips li { flex: 0 0 200px; scroll-snap-align: start; }
+.bsr-clips .bsr-vd-img i { width: 56px; height: 56px; margin: -28px -28px 0 0; font-size: 18px; }
+.bsr-clips .bsr-vd-t { margin-top: 12px; font-size: 19px; }
+.bsr-clips:focus-visible, .bsr-clip:focus-visible { outline: 3px solid var(--bsr-gold); outline-offset: 4px; border-radius: 16px; }
+.bsr-player { width: fit-content; max-width: 94vw; max-height: none; margin: auto; padding: 0; border: 0; background: none; overflow: visible; }
+.bsr-player::backdrop { background: rgba(10, 20, 14, .88); }
+.bsr-player video { display: block; max-width: 94vw; max-height: 82vh; border-radius: 14px; background: #000; }
+.bsr-player button { display: grid; place-items: center; width: 44px; height: 44px; margin: 0 0 10px; border: 0; border-radius: 50%; background: var(--bsr-gold); color: #1c1705; font-size: 18px; }
+.bsr-player button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (max-width: 767px) {
+  .bsr-vds.is-tall { grid-template-columns: 1fr 1fr; gap: 22px 16px; }
+  .is-tall li:first-child { grid-column: 1 / -1; width: 70%; margin: 0 auto; }
+  .bsr-clips li { flex-basis: 156px; }
+}
