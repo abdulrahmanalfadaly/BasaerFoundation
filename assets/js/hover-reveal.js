@@ -54,6 +54,8 @@
                     </div>
                 </div>
             </div>`;
+            // Details that the page does not give would leave empty links for keyboard visitors.
+            this.DOM.reveal.querySelectorAll('.tp-hover-meta a[href="#"]').forEach((link) => link.parentNode.remove());
             this.DOM.el.appendChild(this.DOM.reveal);
             this.DOM.revealInner = this.DOM.reveal.querySelector('.tp-img-reveal-wrapper__inner');
             this.DOM.revealInner.style.overflow = 'hidden';

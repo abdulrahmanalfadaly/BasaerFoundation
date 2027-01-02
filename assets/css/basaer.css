@@ -401,8 +401,10 @@ a.social-twit { color: #1f2620; }
 a:hover.social-twit { border-color: #1f2620; }
 a[style*="width:65px"] .bsr-x { font-size: 24px; }
 @media (max-width: 767px) {
-  #reports .tp-underline-shape-4, #shahrouri .tp-section-title svg, #digital .tp-section-title svg { display: none; }
+  #reports .tp-underline-shape-4, #digital .tp-section-title svg { display: none; }
 }
+/* This heading has two lines, and the stroke under the first crossed the words of the second. */
+#shahrouri .tp-section-title svg { display: none; }
 
 /* Creators' videos strip on the home page: show the whole YouTube thumbnail */
 .tp-instagram-item img.bsr-video-thumb {

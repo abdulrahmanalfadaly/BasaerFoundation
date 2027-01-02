@@ -772,3 +772,47 @@ html { interpolate-size: allow-keywords; }
   .is-tall li:first-child { grid-column: 1 / -1; width: 70%; margin: 0 auto; }
   .bsr-clips li { flex-basis: 156px; }
 }
+
+/* ---------- Fixes from the visual check of 2 January 2027 ---------- */
+/* The lanterns hung behind the words of the menu: on wide screens they start below it. */
+@media (min-width: 1200px) {
+  .bsr-hero-shapes .l1, .bsr-hero-shapes .l2 { -webkit-mask-image: linear-gradient(transparent 22%, #000 40%); mask-image: linear-gradient(transparent 22%, #000 40%); }
+  .bsr-hero-shapes .l1 { top: 74px; width: 60px; }
+  .bsr-hero-shapes .l2 { top: 66px; }
+}
+
+/* The handshake picture is very wide, and a centred crop showed only a sleeve. */
+img[src$="handshake.webp"] { object-position: 31% center; }
+@media (max-width: 767px) {
+  .bsr-hero-bg[style*="handshake.webp"], .tp-breadcrumb__bg[data-background$="campus-breadcrumb-6.webp"] { background-position: 31% center; }
+}
+
+/* The X logo is a drawing, so it needs the size and colour that the icon font gives the others. */
+.bsr-soc .bsr-x { display: block; margin: 0 auto 12px; color: var(--bsr-gold); font-size: 40px; transition: color .4s, transform .6s; }
+.bsr-soc li:hover .bsr-x { color: #1c1705; transform: rotateY(360deg); }
+
+/* Buttons turned the template's dark red under the pointer and after a tap. */
+.tp-btn:hover, .tp-header-1.tp-header-sticky .offcanvas-open-btn:hover { border-color: var(--bsr-gold); background-color: var(--bsr-gold); color: #1c1705; }
+.tp-header-1.tp-header-sticky .offcanvas-open-btn:hover i { color: #1c1705; }
+.tp-megamenu-home-item:hover .tp-megamenu-home-title .orange-deep { color: var(--bsr-gold-text); }
+.tp-event-inner-btn a:hover { border-color: var(--bsr-green); background-color: var(--bsr-green); color: #fff; }
+
+/* The first emergency note needs room before the coloured section that follows it. */
+.is-note:has(+ .is-cream) { padding-bottom: 70px; }
+
+@media (max-width: 767px) {
+  /* The email is hidden on phones, and its divider stayed beside the number. */
+  .tp-header-info-item { margin-left: 0; padding-left: 0; border-left: 0; }
+  .is-note:has(+ .is-cream) { padding-bottom: 48px; }
+}
+
+/* Tables with three columns or more were cut at the edge of a phone with no sign of the rest. */
+@media (max-width: 575px) {
+  .bsr-table table { min-width: 0; }
+  .bsr-table table:has(tr > :nth-child(3)) :is(th, td) { padding: 12px 8px; font-size: 14px; line-height: 1.75; overflow-wrap: break-word; }
+}
+
+/* Small text that was too pale to read easily, and links on dark sections that looked like plain text. */
+.tp-blog-meta span, .tp-event-meta span, .tp-event-item .tp-event-content span { color: #65625d; }
+.bsr-tag { color: #6f5510; }
+.bsr-ck-h p a { text-decoration: underline; text-decoration-color: var(--bsr-gold); text-underline-offset: 6px; }
